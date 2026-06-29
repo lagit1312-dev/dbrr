@@ -1,0 +1,2185 @@
+2026-03-11 17:19:04 [INFO] 🤖 Tiện ích LLM Check: ĐÃ BẬT (Local Proxy - Gemini 3.1 Pro)
+2026-03-11 17:19:04 [INFO] ============================================================
+2026-03-11 17:19:04 [INFO] 🔍 CRAWL FACEBOOK PAGE - TÌM POST THEO TỪ KHÓA v2
+2026-03-11 17:19:04 [INFO]    🛡️  Stealth Mode | 📖 Click Xem thêm
+2026-03-11 17:19:04 [INFO] ============================================================
+2026-03-11 17:19:04 [INFO] 
+============================================================
+2026-03-11 17:19:04 [INFO]   📌 Page: https://www.facebook.com/dakdrinh
+2026-03-11 17:19:04 [INFO]   📌 Từ khóa: "CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP"
+2026-03-11 17:19:04 [INFO]   📌 Scroll: 100 lần
+2026-03-11 17:19:04 [INFO]   📌 Max: 50 bài
+2026-03-11 17:19:04 [INFO] ============================================================
+2026-03-11 17:19:04 [INFO] 
+🌐 Đang mở trình duyệt (stealth)...
+2026-03-11 17:19:05 [INFO]   🔗 Đang truy cập: https://www.facebook.com/dakdrinh
+2026-03-11 17:19:13 [INFO]   🔍 Đang scale trang web về 60% để nhìn được nhiều bài hơn...
+2026-03-11 17:19:15 [INFO]   ✅ Đã đăng nhập!
+2026-03-11 17:19:15 [INFO] 
+============================================================
+2026-03-11 17:19:15 [INFO] 📡 BẮT ĐẦU CRAWL - Từ khóa: "CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP"
+2026-03-11 17:19:15 [INFO] ============================================================
+2026-03-11 17:19:15 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:19:15 [INFO] 📜 Scroll lần 1/100
+2026-03-11 17:19:15 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 17:19:15 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 17:19:15 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Ủy ban Mặt trận Tổ Quốc Việt Nam tỉnh Quảng Ngãi tổ chức Hội nghị tiếp xúc giữa cử tri với người ứng cử đại biểu HĐND tỉnh khóa XIV, nhiệm kỳ 2026 – 2031 tại xã Sơn Tây… Xem thêm
+--------------------------------------------------
+2026-03-11 17:19:18 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:19:18 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Phát huy vai trò của tổ chức đảng ở vùng dân tộc thiểu số
+D… Xem thêm
+--------------------------------------------------
+2026-03-11 17:19:20 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:19:20 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Hội nghị tiếp xúc cử tri với người ứng cử đại biểu Quốc hội khóa XVI và đại biểu HĐND tỉnh nhiệm kỳ 2026-2031 tại xã Sơn Tây
+Sáng ngày 10/3/2026, Ủy ban Mặt trận Tổ quố… Xem thêm
+--------------------------------------------------
+2026-03-11 17:19:22 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:19:22 [INFO]   📊 Quét thêm 3 bài (Tổng: 3 đã quét | 0 khớp)
+2026-03-11 17:19:23 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:19:23 [INFO] 📜 Scroll lần 2/100
+2026-03-11 17:19:23 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 17:19:23 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 17:19:23 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Từ lá phiếu lịch sử năm 1946 đến khát vọng hùng cường
+N… Xem thêm
+--------------------------------------------------
+2026-03-11 17:19:25 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:19:25 [INFO]   📊 Quét thêm 1 bài (Tổng: 4 đã quét | 0 khớp)
+2026-03-11 17:19:26 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:19:26 [INFO] 📜 Scroll lần 3/100
+2026-03-11 17:19:26 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 17:19:26 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 17:19:26 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ 15/3/2026 - Ngày hội non sông và kỳ vọng của cử tri
+N… Xem thêm
+--------------------------------------------------
+2026-03-11 17:19:29 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:19:29 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Chi tiết nội dung thể lệ bầu cử
+T… Xem thêm
+--------------------------------------------------
+2026-03-11 17:19:31 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:19:31 [INFO]   📊 Quét thêm 2 bài (Tổng: 6 đã quét | 0 khớp)
+2026-03-11 17:19:32 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:19:32 [INFO] 📜 Scroll lần 4/100
+2026-03-11 17:19:32 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 17:19:32 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 17:19:32 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Hướng dẫn quy trình bỏ phiếu bầu cử đại biểu Quốc hội và HĐND các cấp nhiệm kỳ 2026 - 2031.
+--------------------------------------------------
+2026-03-11 17:19:35 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:19:35 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+[Infographic]. Quy trình bỏ phiếu bầu cử diễn ra như thế nào?… Xem thêm
+--------------------------------------------------
+2026-03-11 17:19:38 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:19:38 [INFO]   📊 Quét thêm 2 bài (Tổng: 8 đã quét | 0 khớp)
+2026-03-11 17:19:39 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:19:39 [INFO] 📜 Scroll lần 5/100
+2026-03-11 17:19:39 [DEBUG]     [Trace] HTML quét được 6 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 6.
+2026-03-11 17:19:39 [DEBUG]   [Debug] Tìm thấy 6 bài viết trên màn hình.
+2026-03-11 17:19:39 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ NGƯỜI DÂN KHÔNG NÊN TÍCH TRỮ XĂNG, DẦU TRONG NHÀ… Xem thêm
+--------------------------------------------------
+2026-03-11 17:19:42 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:19:42 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+DANH SÁCH CHÍNH THỨC NHỮNG NGƯỜI ỨNG CỬ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN XÃ SƠN TÂY KHÓA II, NHIỆM KỲ 2026 – 2031 TẠI ĐƠN VỊ BẦU CỬ SỐ 3
+ ĐƠN VỊ BẦU CỬ SỐ 3 GỒM CÁC THÔN… Xem thêm
+--------------------------------------------------
+2026-03-11 17:19:44 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:19:44 [INFO]   📊 Quét thêm 2 bài (Tổng: 10 đã quét | 0 khớp)
+2026-03-11 17:19:45 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:19:45 [INFO] 📜 Scroll lần 6/100
+2026-03-11 17:19:45 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 17:19:45 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 17:19:45 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+DẤU ẤN PHỤ NỮ VIỆT NAM TRONG TIẾN TRÌNH ĐỔI MỚI VÀ PHÁT TRIỂN… Xem thêm
+--------------------------------------------------
+2026-03-11 17:19:48 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:19:48 [INFO]   📊 Quét thêm 1 bài (Tổng: 11 đã quét | 0 khớp)
+2026-03-11 17:19:48 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:19:48 [INFO] 📜 Scroll lần 7/100
+2026-03-11 17:19:49 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 17:19:49 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 17:19:49 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+DANH SÁCH CHÍNH THỨC NHỮNG NGƯỜI ỨNG CỬ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN XÃ SƠN TÂY KHÓA II, NHIỆM KỲ 2026 – 2031 TẠI ĐƠN VỊ BẦU CỬ SỐ 5
+ ĐƠN VỊ BẦU CỬ SỐ 5 GỒM CÁC THÔN… Xem thêm
+--------------------------------------------------
+2026-03-11 17:19:51 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:19:51 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+TA ĐI ĐÚNG HƯỚNG
+--------------------------------------------------
+2026-03-11 17:19:53 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:19:53 [INFO]   📊 Quét thêm 2 bài (Tổng: 13 đã quét | 0 khớp)
+2026-03-11 17:19:53 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:19:53 [INFO] 📜 Scroll lần 8/100
+2026-03-11 17:19:53 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 17:19:53 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 17:19:53 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+DANH SÁCH CHÍNH THỨC NHỮNG NGƯỜI ỨNG CỬ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN XÃ SƠN TÂY KHÓA II, NHIỆM KỲ 2026 – 2031 TẠI ĐƠN VỊ BẦU CỬ SỐ 4
+ ĐƠN VỊ BẦU CỬ SỐ 4 GỒM CÁC THÔN… Xem thêm
+--------------------------------------------------
+2026-03-11 17:19:56 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:19:56 [INFO]   📊 Quét thêm 1 bài (Tổng: 14 đã quét | 0 khớp)
+2026-03-11 17:19:56 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:19:56 [INFO] 📜 Scroll lần 9/100
+2026-03-11 17:19:56 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 17:19:56 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 17:19:57 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:19:57 [INFO] 📜 Scroll lần 10/100
+2026-03-11 17:19:57 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 17:19:57 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 17:19:57 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+DANH SÁCH CHÍNH THỨC NHỮNG NGƯỜI ỨNG CỬ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN XÃ SƠN TÂY KHÓA II, NHIỆM KỲ 2026 – 2031 TẠI ĐƠN VỊ BẦU CỬ SỐ 2
+ ĐƠN VỊ BẦU CỬ SỐ 2 GỒM CÁC THÔN… Xem thêm
+--------------------------------------------------
+2026-03-11 17:19:59 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:19:59 [INFO]   📊 Quét thêm 1 bài (Tổng: 15 đã quét | 0 khớp)
+2026-03-11 17:20:00 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:20:00 [INFO] 📜 Scroll lần 11/100
+2026-03-11 17:20:00 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 17:20:00 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 17:20:00 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+DANH SÁCH CHÍNH THỨC NHỮNG NGƯỜI ỨNG CỬ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN XÃ SƠN TÂY KHÓA II, NHIỆM KỲ 2026 – 2031 TẠI ĐƠN VỊ BẦU CỬ SỐ 1
+ ĐƠN VỊ BẦU CỬ SỐ 1 GỒM CÁC THÔN TÀ DÔ
+--------------------------------------------------
+2026-03-11 17:20:02 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:20:02 [INFO]   📊 Quét thêm 1 bài (Tổng: 16 đã quét | 0 khớp)
+2026-03-11 17:20:03 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:20:03 [INFO] 📜 Scroll lần 12/100
+2026-03-11 17:20:03 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 17:20:03 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 17:20:03 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Thông tin tiếp tục hợp nhất 34 tỉnh, thành phố còn 16 tỉnh, thành phố là không chính xác… Xem thêm
+--------------------------------------------------
+2026-03-11 17:20:05 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:20:05 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Bầu cử là quyền và nghĩa vụ của công dân
+Q… Xem thêm
+--------------------------------------------------
+2026-03-11 17:20:07 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:20:07 [INFO]   📊 Quét thêm 2 bài (Tổng: 18 đã quét | 0 khớp)
+2026-03-11 17:20:08 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:20:08 [INFO] 📜 Scroll lần 13/100
+2026-03-11 17:20:08 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 17:20:08 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 17:20:08 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Xã Sơn Tây long trọng tổ chức Lễ tiễn đưa thanh niên lên đường nhập ngũ năm 2026
+Chiều ngày 03/03/2026, xã Sơn Tây đã long trọng tổ chức tiễn đưa thanh niên ưu tú của đ… Xem thêm
+--------------------------------------------------
+2026-03-11 17:20:10 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:20:10 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+QUY ĐỊNH VỀ PHIẾU BẦU CỬ
+ ---… Xem thêm
+--------------------------------------------------
+2026-03-11 17:20:13 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:20:13 [INFO]   📊 Quét thêm 2 bài (Tổng: 20 đã quét | 0 khớp)
+2026-03-11 17:20:14 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:20:14 [INFO] 📜 Scroll lần 14/100
+2026-03-11 17:20:14 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 17:20:14 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 17:20:14 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Từ lá phiếu đến Hiệu quả quản trị quốc gia: Ý nghĩa của bầu cử năm 2026
+N… Xem thêm
+--------------------------------------------------
+2026-03-11 17:20:18 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:20:18 [INFO]   📊 Quét thêm 1 bài (Tổng: 21 đã quét | 0 khớp)
+2026-03-11 17:20:19 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:20:19 [INFO] 📜 Scroll lần 15/100
+2026-03-11 17:20:19 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 17:20:19 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 17:20:19 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Xã Sơn Tây tổ chức Lễ Chào cờ và sinh hoạt chính trị dưới cờ gắn với học tập và làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh tháng 3 năm 2026
+Sáng ngày 02/3/2026,… Xem thêm
+--------------------------------------------------
+2026-03-11 17:20:21 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:20:21 [INFO]   📊 Quét thêm 1 bài (Tổng: 22 đã quét | 0 khớp)
+2026-03-11 17:20:22 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:20:22 [INFO] 📜 Scroll lần 16/100
+2026-03-11 17:20:22 [DEBUG]     [Trace] HTML quét được 6 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 6.
+2026-03-11 17:20:22 [DEBUG]   [Debug] Tìm thấy 6 bài viết trên màn hình.
+2026-03-11 17:20:22 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Đồng chí Phạm Văn Đồng: Nhà chính trị, ngoại giao, nhà văn hóa lớn của Đảng và dân tộc
+9… Xem thêm
+--------------------------------------------------
+2026-03-11 17:20:25 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:20:25 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+6 nhiệm vụ trọng tâm trong Chương trình hành động của Ban Chấp hành TW Đảng… Xem thêm
+--------------------------------------------------
+2026-03-11 17:20:28 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:20:28 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+CUỘC THI TRỰC TUYẾN TÌM HIỂU BẦU CỬ QUỐC HỘI VÀ BẦU CỬ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN CÁC CẤPĐề nghị toàn thể cán bộ, đảng viên, công chức, viên chức, người lao động, chiế… Xem thêm
+--------------------------------------------------
+2026-03-11 17:20:36 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:20:36 [INFO]   📊 Quét thêm 3 bài (Tổng: 25 đã quét | 0 khớp)
+2026-03-11 17:20:37 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:20:37 [INFO] 📜 Scroll lần 17/100
+2026-03-11 17:20:37 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 17:20:37 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 17:20:37 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ ĐỒNG CHÍ PHẠM VĂN ĐỒNG - NGƯỜI CON ƯU TÚ CỦA QUÊ HƯƠNG QUẢNG NGÃI 
+Đ… Xem thêm
+--------------------------------------------------
+2026-03-11 17:20:39 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:20:39 [INFO]   📊 Quét thêm 1 bài (Tổng: 26 đã quét | 0 khớp)
+2026-03-11 17:20:40 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:20:40 [INFO] 📜 Scroll lần 18/100
+2026-03-11 17:20:40 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 17:20:40 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 17:20:40 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Kỷ niệm 120 năm Ngày sinh Thủ tướng Phạm Văn Đồng
+T… Xem thêm
+--------------------------------------------------
+2026-03-11 17:20:42 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:20:42 [INFO]   📊 Quét thêm 1 bài (Tổng: 27 đã quét | 0 khớp)
+2026-03-11 17:20:43 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:20:43 [INFO] 📜 Scroll lần 19/100
+2026-03-11 17:20:43 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 17:20:43 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 17:20:43 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Sáng 1/3/2026, Thủ tướng Phạm Minh Chính dự Lễ kỷ niệm 120 năm Ngày sinh Thủ tướng Phạm Văn Đồng (1/3/1906 - 2026), tại Khu lưu niệm Thủ tướng Phạm Văn Đồng ở xã Mộ … Xem thêm
+--------------------------------------------------
+2026-03-11 17:20:53 [INFO]   📊 Quét thêm 1 bài (Tổng: 28 đã quét | 0 khớp)
+2026-03-11 17:20:53 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 17:20:53 [INFO] 📜 Scroll lần 20/100
+2026-03-11 17:20:53 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 17:20:53 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 17:20:53 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+  [Trực tiếp] Lễ Kỷ niệm 120 năm Ngày sinh Thủ tướng Phạm Văn Đồng (01/3/1906-01/3/2026)
+--------------------------------------------------
+2026-03-11 17:20:59 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 17:20:59 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP CỦA NHÀ VĂN HÓA LỚN PHẠM VĂN ĐỒNG
+Đ… Xem thêm
+--------------------------------------------------
+2026-03-11 17:21:02 [DEBUG]     [LLM Debug] Result: True
+2026-03-11 17:21:02 [INFO] 
+  🎯 TÌM THẤY BÀI MỚI! (Bài #30) | ĐẮK ĐRINH
+2026-03-11 17:21:02 [INFO]      🔗 Link: https://www.facebook.com/photo/?fbid=1353831333450630&set=pcb.1353831740117256&__cft__[0]=AZbJnf_56OfTAhpP5SliexuOAeboDDH5ZtwWYzgvWOzqBxkPozz1OoSpDjiWouzEm7vfJpoFFaI8TDlgIS_JFYHEFw7RyiTylS06vLO4BfNGGiSv9MhtQVRQ7bk7clR_ogUBsnsYK4HlA0I7LeeFwRF0BHiut0GbdIC0bKfGje1TQiEfkOGBSWZbKMRURtFd4aHftuadBsZxFGmmST0ltTmDQX831XIKI4q5V5L6AGF4Xw&__tn__=*b0H-y-R
+2026-03-11 17:21:02 [INFO]      📝 " CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP CỦA NHÀ VĂN HÓA LỚN PHẠM VĂN ĐỒNG Đ… Xem thêm..."
+2026-03-11 17:21:02 [INFO]      👍 Reactions: 2 | 💬 Comments: 0 | 🔄 Shares: 0
+2026-03-11 17:21:02 [INFO] 
+  🛑 Đã tìm thấy bài post trùng khớp! Dừng lướt và lưu vào file output...
+2026-03-11 17:21:02 [INFO]   🔗 [Cập nhật Link] Lấy được Link chuẩn: https://www.facebook.com/dakdrinh/posts/pfbid02654wCtbAj7ZpE...
+2026-03-11 17:21:02 [INFO]   🖱️  Đã CLICK CHUỘT PHẢI vào thẻ thời gian của bài viết trên trình duyệt!
+2026-03-11 17:21:02 [INFO]   🔄 Đang gọi API convert link sang dạng ID...
+2026-03-11 17:21:03 [ERROR] ❌ API trả về nhưng không chứa 'post_id'. Chi tiết response:
+{'error': 'Link không tồn tại hoặc chưa để chế độ công khai!!', 'code': 400}
+2026-03-11 17:21:03 [WARNING]   ⚠️ Convert link thất bại, dùng link fallback.
+2026-03-11 17:21:03 [INFO] 
+============================================================
+2026-03-11 17:21:03 [INFO] 📊 KẾT QUẢ: 1 bài chứa "CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP"
+2026-03-11 17:21:03 [INFO] ============================================================
+2026-03-11 17:21:03 [INFO] 
+────────────────────────────────────────
+2026-03-11 17:21:03 [INFO] Bài #1
+2026-03-11 17:21:03 [INFO]   👤 Tác giả:   ĐẮK ĐRINH
+2026-03-11 17:21:03 [INFO]   📝 Nội dung:  CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP CỦA NHÀ VĂN HÓA LỚN PHẠM VĂN ĐỒNG Đ… Xem thêm...
+2026-03-11 17:21:03 [INFO]   👍 Reactions: 2
+2026-03-11 17:21:03 [INFO]   💬 Comments:  0
+2026-03-11 17:21:03 [INFO]   🔄 Shares:    0
+2026-03-11 17:21:03 [INFO]   🔗 Link:      https://www.facebook.com/dakdrinh/posts/pfbid02654wCtbAj7ZpE55LB1eUmbp1BQF7uRoJbHPpTm9oacW96K2bVJWks15pU7ihCFh5l
+2026-03-11 17:21:03 [INFO] 
+💾 Đã lưu vào: ./output/fb_CỐT_CÁCH_THANH_TAO__TRÍ_TUỆ_MẪ_20260311_172103.json
+2026-03-11 20:48:15 [INFO] ✅ Hoàn tất!
+2026-03-11 20:49:39 [INFO] 🤖 Tiện ích LLM Check: ĐÃ BẬT (Local Proxy - Gemini 3.1 Pro)
+2026-03-11 20:49:39 [INFO] ============================================================
+2026-03-11 20:49:39 [INFO] 🔍 CRAWL FACEBOOK PAGE - TÌM POST THEO TỪ KHÓA v2
+2026-03-11 20:49:39 [INFO]    🛡️  Stealth Mode | 📖 Click Xem thêm
+2026-03-11 20:49:39 [INFO] ============================================================
+2026-03-11 20:49:39 [INFO] 
+============================================================
+2026-03-11 20:49:39 [INFO]   📌 Page: https://www.facebook.com/groups/441817263305620
+2026-03-11 20:49:39 [INFO]   📌 Từ khóa: "CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP"
+2026-03-11 20:49:39 [INFO]   📌 Scroll: 100 lần
+2026-03-11 20:49:39 [INFO]   📌 Max: 50 bài
+2026-03-11 20:49:39 [INFO] ============================================================
+2026-03-11 20:49:39 [INFO] 
+🌐 Đang mở trình duyệt (stealth)...
+2026-03-11 20:49:40 [INFO]   🔗 Đang truy cập: https://www.facebook.com/groups/441817263305620
+2026-03-11 20:49:46 [INFO]   🔍 Đang scale trang web về 60% để nhìn được nhiều bài hơn...
+2026-03-11 20:49:47 [INFO]   ✅ Đã đăng nhập!
+2026-03-11 20:49:47 [INFO] 
+============================================================
+2026-03-11 20:49:47 [INFO] 📡 BẮT ĐẦU CRAWL - Từ khóa: "CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP"
+2026-03-11 20:49:47 [INFO] ============================================================
+2026-03-11 20:49:47 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:49:47 [INFO] 📜 Scroll lần 1/100
+2026-03-11 20:49:47 [DEBUG]     [Trace] HTML quét được 1 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 1.
+2026-03-11 20:49:47 [DEBUG]   [Debug] Tìm thấy 1 bài viết trên màn hình.
+2026-03-11 20:49:47 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Đăk Kôi rực rỡ cờ hoa chào đón ngày Hội lớn 15/3
+--------------------------------------------------
+2026-03-11 20:49:58 [INFO]   📊 Quét thêm 1 bài (Tổng: 1 đã quét | 0 khớp)
+2026-03-11 20:49:58 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:49:58 [INFO] 📜 Scroll lần 2/100
+2026-03-11 20:49:58 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:49:58 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:49:58 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Nhớ kĩ nha mn!
+--------------------------------------------------
+2026-03-11 20:50:01 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 20:50:01 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ BÀ CON LƯU Ý
+-… Xem thêm
+--------------------------------------------------
+2026-03-11 20:50:11 [INFO]   📊 Quét thêm 2 bài (Tổng: 3 đã quét | 0 khớp)
+2026-03-11 20:50:13 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:50:13 [INFO] 📜 Scroll lần 3/100
+2026-03-11 20:50:13 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 20:50:13 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 20:50:13 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:50:13 [INFO] 📜 Scroll lần 4/100
+2026-03-11 20:50:13 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:50:13 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:50:13 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Hướng dẫn bà con cử tri tham gia bầu cử đại biểu Quốc Hội khoá XVI và đại biểu HĐND các cấp nhiệm kỳ 2026 - 2031: 6 bước cần ghi nhớ!
+--------------------------------------------------
+2026-03-11 20:50:17 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 20:50:17 [INFO]   📊 Quét thêm 1 bài (Tổng: 4 đã quét | 0 khớp)
+2026-03-11 20:50:17 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:50:17 [INFO] 📜 Scroll lần 5/100
+2026-03-11 20:50:17 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:50:17 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:50:18 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:50:18 [INFO] 📜 Scroll lần 6/100
+2026-03-11 20:50:18 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 20:50:18 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 20:50:18 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+https://dakkoi.quangngai.gov.vn/.../uy-ban-mttq-viet-nam...
+--------------------------------------------------
+2026-03-11 20:50:28 [INFO]   📊 Quét thêm 1 bài (Tổng: 5 đã quét | 0 khớp)
+2026-03-11 20:50:30 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:50:30 [INFO] 📜 Scroll lần 7/100
+2026-03-11 20:50:30 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 20:50:30 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 20:50:31 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:50:31 [INFO] 📜 Scroll lần 8/100
+2026-03-11 20:50:31 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 20:50:31 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 20:50:31 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Từ lá phiếu lịch sử năm 1946 đến khát vọng hùng cường
+N… Xem thêm
+--------------------------------------------------
+2026-03-11 20:50:35 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 20:50:35 [INFO]   📊 Quét thêm 1 bài (Tổng: 6 đã quét | 0 khớp)
+2026-03-11 20:50:36 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:50:36 [INFO] 📜 Scroll lần 9/100
+2026-03-11 20:50:36 [DEBUG]     [Trace] HTML quét được 1 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 1.
+2026-03-11 20:50:36 [DEBUG]   [Debug] Tìm thấy 1 bài viết trên màn hình.
+2026-03-11 20:50:36 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:50:36 [INFO] 📜 Scroll lần 10/100
+2026-03-11 20:50:36 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:50:36 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:50:36 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ 15/3/2026 - Ngày hội non sông và kỳ vọng của cử tri. 
+Ngày 15/3/2026, cử tri cả nước sẽ tham gia bầu cử đại biểu Quốc hội khóa XVI và đại biểu Hội đồng nhân dân (HĐND) các cấp nhiệm kỳ 2026-2031. Đây là đợt sinh hoạt chính trị đặc biệt quan trọng, thể hiện quyền làm chủ của nhân dân thông qua lá phiếu lựa chọn những đại biểu đại diện cho ý chí, nguyện vọng của dân tộc trong giai đoạn phát triển mới.
+Tại Hội nghị toàn quốc triển kh… Xem thêm
+--------------------------------------------------
+2026-03-11 20:50:40 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 20:50:40 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Từ lá phiếu lịch sử năm 1946 đến khát vọng hùng cường. 
+N… Xem thêm
+--------------------------------------------------
+2026-03-11 20:50:43 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 20:50:43 [INFO]   📊 Quét thêm 2 bài (Tổng: 8 đã quét | 0 khớp)
+2026-03-11 20:50:43 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:50:43 [INFO] 📜 Scroll lần 11/100
+2026-03-11 20:50:43 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:50:43 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:50:44 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:50:44 [INFO] 📜 Scroll lần 12/100
+2026-03-11 20:50:44 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:50:44 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:50:44 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Từ lá phiếu lịch sử năm 1946 đến khát vọng hùng cường.
+Ngày 6/1/1946, lần đầu tiên Nhân dân Việt Nam trực tiếp bỏ phiếu bầu ra Quốc hội của mình. Lá phiếu của ngày Tổng tuyển cử đầu tiên ấy không chỉ bầu ra Quốc hội khóa I, mà còn xác lập nền tảng chính danh cho Nhà nước Việt Nam mới, trong đó Quốc hội giữ vai trò trung tâm trong việc thể chế hóa ý chí và nguyện vọng của nhân dân, biến hành động thành những giá trị phát triển bền vững cho đất nước và vì hạnh phúc ấm no củ… Xem thêm
+--------------------------------------------------
+2026-03-11 20:50:47 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 20:50:47 [INFO]   📊 Quét thêm 1 bài (Tổng: 9 đã quét | 0 khớp)
+2026-03-11 20:50:48 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:50:48 [INFO] 📜 Scroll lần 13/100
+2026-03-11 20:50:48 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 20:50:48 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 20:50:49 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:50:49 [INFO] 📜 Scroll lần 14/100
+2026-03-11 20:50:49 [DEBUG]     [Trace] HTML quét được 1 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 1.
+2026-03-11 20:50:49 [DEBUG]   [Debug] Tìm thấy 1 bài viết trên màn hình.
+2026-03-11 20:50:50 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:50:50 [INFO] 📜 Scroll lần 15/100
+2026-03-11 20:50:50 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 20:50:50 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 20:50:50 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Từ lá phiếu lịch sử năm 1946 đến khát vọng hùng cường. 
+Ngày 6/1/1946, lần đầu tiên Nhân dân Việt Nam trực tiếp bỏ phiếu bầu ra Quốc hội của mình. Lá phiếu của ngày Tổng tuyển cử đầu tiên ấy không chỉ bầu ra Quốc hội khóa I, mà còn xác lập nền tảng chính danh cho Nhà nước Việt Nam mới, trong đó Quốc hội giữ vai trò trung tâm trong việc thể chế hóa ý chí và nguyện vọng của nhân dân, biến hành động thành những giá trị phát triển bền vững cho đất nước và vì hạnh phúc ấm no củ… Xem thêm
+--------------------------------------------------
+2026-03-11 20:51:00 [INFO]   📊 Quét thêm 1 bài (Tổng: 10 đã quét | 0 khớp)
+2026-03-11 20:51:01 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:51:01 [INFO] 📜 Scroll lần 16/100
+2026-03-11 20:51:01 [DEBUG]     [Trace] HTML quét được 1 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 1.
+2026-03-11 20:51:01 [DEBUG]   [Debug] Tìm thấy 1 bài viết trên màn hình.
+2026-03-11 20:51:01 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:51:01 [INFO] 📜 Scroll lần 17/100
+2026-03-11 20:51:01 [DEBUG]     [Trace] HTML quét được 1 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 1.
+2026-03-11 20:51:01 [DEBUG]   [Debug] Tìm thấy 1 bài viết trên màn hình.
+2026-03-11 20:51:02 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:51:02 [INFO] 📜 Scroll lần 18/100
+2026-03-11 20:51:02 [DEBUG]     [Trace] HTML quét được 0 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 0.
+2026-03-11 20:51:02 [DEBUG]   [Debug] Tìm thấy 0 bài viết trên màn hình.
+2026-03-11 20:51:03 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:51:03 [INFO] 📜 Scroll lần 19/100
+2026-03-11 20:51:03 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 20:51:03 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 20:51:03 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+[Infographic]. Quy trình bỏ phiếu bầu cử diễn ra như thế nào?… Xem thêm
+--------------------------------------------------
+2026-03-11 20:51:05 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 20:51:05 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Những điều cử tri cần biết trước ngày bầu cử 15.3.2026… Xem thêm
+--------------------------------------------------
+2026-03-11 20:51:15 [INFO]   📊 Quét thêm 2 bài (Tổng: 12 đã quét | 0 khớp)
+2026-03-11 20:51:16 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:51:16 [INFO] 📜 Scroll lần 20/100
+2026-03-11 20:51:16 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:51:16 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:51:16 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Nhân dịp kỷ niệm 116 năm Ngày Quốc tế Phụ nữ (8/3/1910 – 8/3/2026) và 1986 năm Khởi nghĩa Hai Bà Trưng, Hội Liên hiệp Phụ nữ xã Đăk Kôi đã tổ chức Hội thi Dân vũ lần th… Xem thêm
+--------------------------------------------------
+2026-03-11 20:51:19 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 20:51:19 [INFO]   📊 Quét thêm 1 bài (Tổng: 13 đã quét | 0 khớp)
+2026-03-11 20:51:19 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:51:19 [INFO] 📜 Scroll lần 21/100
+2026-03-11 20:51:19 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:51:19 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:51:20 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:51:20 [INFO] 📜 Scroll lần 22/100
+2026-03-11 20:51:20 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:51:20 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:51:21 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:51:21 [INFO] 📜 Scroll lần 23/100
+2026-03-11 20:51:21 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:51:21 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:51:21 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Báo và Phát thanh, Truyền hình Quảng Ngãi trân trọng giới thiệu chương trình hành động của ứng cử viên đại biểu Quốc hội khóa XVI ĐINH THỊ HỒNG MINH, thuộc Đơn vị … Xem thêm
+--------------------------------------------------
+2026-03-11 20:51:25 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 20:51:25 [INFO]   📊 Quét thêm 1 bài (Tổng: 14 đã quét | 0 khớp)
+2026-03-11 20:51:25 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:51:25 [INFO] 📜 Scroll lần 24/100
+2026-03-11 20:51:25 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:51:25 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:51:25 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+https://www.facebook.com/share/p/19N87xpHJx/
+--------------------------------------------------
+2026-03-11 20:51:35 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Sáng ngày 05/3/2026, tại Hội trường Trung tâm hành chính xã Đăk Kôi (thôn Kon Mong Tu), UBND xã Đăk Kôi long trọng tổ chức Lễ chúc thọ, mừng thọ Người cao tuổi năm 2026… Xem thêm
+--------------------------------------------------
+2026-03-11 20:51:45 [INFO]   📊 Quét thêm 2 bài (Tổng: 16 đã quét | 0 khớp)
+2026-03-11 20:51:46 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:51:46 [INFO] 📜 Scroll lần 25/100
+2026-03-11 20:51:46 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 20:51:46 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 20:51:46 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Thông tin tiếp tục hợp nhất 34 tỉnh, thành phố còn 16 tỉnh, thành phố là không chính xác… Xem thêm
+--------------------------------------------------
+2026-03-11 20:51:56 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Phút chia tay tân binh lên đường nhập ngũ… Xem thêm
+--------------------------------------------------
+2026-03-11 20:52:06 [INFO]   📊 Quét thêm 2 bài (Tổng: 18 đã quét | 0 khớp)
+2026-03-11 20:52:07 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:52:07 [INFO] 📜 Scroll lần 26/100
+2026-03-11 20:52:07 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 20:52:07 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 20:52:07 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Công an tỉnh QUẢNG NGÃI trân trọng giới thiệu TIỂU SỬ TÓM TẮT và CHƯƠNG TRÌNH HÀNH ĐỘNG ứng cử viên ĐẠI BIỂU QUỐC HỘI KHOÁ XVI, nhiệm kỳ 2026 - 2031: 
+Đồng … Xem thêm
+--------------------------------------------------
+2026-03-11 20:52:17 [INFO]   📊 Quét thêm 1 bài (Tổng: 19 đã quét | 0 khớp)
+2026-03-11 20:52:17 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:52:17 [INFO] 📜 Scroll lần 27/100
+2026-03-11 20:52:17 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 20:52:17 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 20:52:17 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Công an tỉnh QUẢNG NGÃI trân trọng giới thiệu TIỂU SỬ TÓM TẮT và CHƯƠNG TRÌNH HÀNH ĐỘNG ứng cử viên ĐẠI BIỂU QUỐC HỘI KHOÁ XVI, nhiệm kỳ 2026 - 2031: … Xem thêm
+--------------------------------------------------
+2026-03-11 20:52:27 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Bầu cử Quốc hội-HĐND: Bầu cử là quyền và nghĩa vụ của công dân
+--------------------------------------------------
+2026-03-11 20:52:37 [INFO]   📊 Quét thêm 2 bài (Tổng: 21 đã quét | 0 khớp)
+2026-03-11 20:52:38 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:52:38 [INFO] 📜 Scroll lần 28/100
+2026-03-11 20:52:38 [DEBUG]     [Trace] HTML quét được 6 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 6.
+2026-03-11 20:52:38 [DEBUG]   [Debug] Tìm thấy 6 bài viết trên màn hình.
+2026-03-11 20:52:38 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Những lưu ý
+--------------------------------------------------
+2026-03-11 20:52:41 [DEBUG]     [LLM Debug] Result: False
+2026-03-11 20:52:41 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+CÔNG VIỆC TỔ BẦU CỬ PHẢI LÀM TRƯỚC NGÀY BẦU CỬ… Xem thêm
+--------------------------------------------------
+2026-03-11 20:52:51 [INFO]   📊 Quét thêm 2 bài (Tổng: 23 đã quét | 0 khớp)
+2026-03-11 20:52:51 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:52:51 [INFO] 📜 Scroll lần 29/100
+2026-03-11 20:52:51 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 20:52:51 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 20:52:52 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:52:52 [INFO] 📜 Scroll lần 30/100
+2026-03-11 20:52:52 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 20:52:52 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 20:52:52 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Bầu cử Quốc hội và HĐND: Sự kiện chính trị quan trọng của đất nước 
+C… Xem thêm
+--------------------------------------------------
+2026-03-11 20:53:02 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+https://www.facebook.com/share/p/1DVKxUoYKW/
+--------------------------------------------------
+2026-03-11 20:53:12 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Sáng ngày 03/3/2026, tại Hội trường UBND xã, Ủy ban nhân dân xã Đăk Kôi đã tổ chức buổi gặp mặt, động viên công dân lên đường nhập ngũ năm 2026 
+ Tham dự buổi gặp mặt c… Xem thêm
+--------------------------------------------------
+2026-03-11 20:53:22 [INFO]   📊 Quét thêm 3 bài (Tổng: 26 đã quét | 0 khớp)
+2026-03-11 20:53:23 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:53:23 [INFO] 📜 Scroll lần 31/100
+2026-03-11 20:53:23 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 20:53:23 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 20:53:23 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+https://www.facebook.com/share/p/18MaTTtJAV/
+--------------------------------------------------
+2026-03-11 20:53:33 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Sáng ngày 03/03, tại nhà rông văn hóa thôn Kon Lung, Ban Thường trực UBMTTQVN xã Đăk Kôi đã chủ trì tổ chức Hội nghị tiếp xúc cử tri với người ứng cử đại biểu Hội đồng … Xem thêm
+--------------------------------------------------
+2026-03-11 20:53:43 [INFO]   📊 Quét thêm 2 bài (Tổng: 28 đã quét | 0 khớp)
+2026-03-11 20:53:44 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:53:44 [INFO] 📜 Scroll lần 32/100
+2026-03-11 20:53:44 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 20:53:44 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 20:53:44 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:53:44 [INFO] 📜 Scroll lần 33/100
+2026-03-11 20:53:44 [DEBUG]     [Trace] HTML quét được 6 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 6.
+2026-03-11 20:53:44 [DEBUG]   [Debug] Tìm thấy 6 bài viết trên màn hình.
+2026-03-11 20:53:44 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Sáng 02/3/2026, tại Hội trường Trung tâm Chính trị - Hành chính xã, Đảng ủy xã Đăk Kôi tổ chức Lễ công bố và trao các quyết định về công tác cán bộ. Đồng chí Nguyễn Văn… Xem thêm
+--------------------------------------------------
+2026-03-11 20:53:54 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ DANH SÁCH CHÍNH THỨC NGƯỜI ỨNG CỬ ĐẠI BIỂU HĐND XÃ NHIỆM KỲ 2026-2031 TẠI CỤM THÔN TU RƠ BĂNG, TEA REANG, TRĂNG NÓ - KON BLO - ĐƠN VỊ BẦU CỬ SỐ 06
+ Ủy ban bầu cử xã … Xem thêm
+--------------------------------------------------
+2026-03-11 20:54:04 [INFO]   📊 Quét thêm 2 bài (Tổng: 30 đã quét | 0 khớp)
+2026-03-11 20:54:05 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:54:05 [INFO] 📜 Scroll lần 34/100
+2026-03-11 20:54:05 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 20:54:05 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 20:54:05 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ DANH SÁCH CHÍNH THỨC NGƯỜI ỨNG CỬ ĐẠI BIỂU HĐND XÃ NHIỆM KỲ 2026-2031 TẠI CỤM THÔN NGỌC RĂNG - NHÂN LIẾU, TU KRỐI - ĐƠN VỊ BẦU CỬ SỐ 05
+ Ủy ban bầu cử xã Đăk Kôi đã … Xem thêm
+--------------------------------------------------
+2026-03-11 20:54:15 [INFO]   📊 Quét thêm 1 bài (Tổng: 31 đã quét | 0 khớp)
+2026-03-11 20:54:16 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:54:16 [INFO] 📜 Scroll lần 35/100
+2026-03-11 20:54:16 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:54:16 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:54:16 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:54:16 [INFO] 📜 Scroll lần 36/100
+2026-03-11 20:54:16 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 20:54:16 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 20:54:16 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Từ lá phiếu đến Hiệu quả quản trị quốc gia: Ý nghĩa của bầu cử năm 2026
+N… Xem thêm
+--------------------------------------------------
+2026-03-11 20:54:26 [INFO]   📊 Quét thêm 1 bài (Tổng: 32 đã quét | 0 khớp)
+2026-03-11 20:54:27 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:54:27 [INFO] 📜 Scroll lần 37/100
+2026-03-11 20:54:27 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 20:54:27 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 20:54:27 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+"TUẦN LỄ ÁO DÀI" VÀ ĐỒNG DIỄN DÂN VŨ NĂM 2026 … Xem thêm
+--------------------------------------------------
+2026-03-11 20:54:37 [INFO]   📊 Quét thêm 1 bài (Tổng: 33 đã quét | 0 khớp)
+2026-03-11 20:54:38 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:54:38 [INFO] 📜 Scroll lần 38/100
+2026-03-11 20:54:38 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 20:54:38 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 20:54:38 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:54:38 [INFO] 📜 Scroll lần 39/100
+2026-03-11 20:54:38 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 20:54:38 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 20:54:39 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:54:39 [INFO] 📜 Scroll lần 40/100
+2026-03-11 20:54:39 [DEBUG]     [Trace] HTML quét được 1 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 1.
+2026-03-11 20:54:39 [DEBUG]   [Debug] Tìm thấy 1 bài viết trên màn hình.
+2026-03-11 20:54:40 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:54:40 [INFO] 📜 Scroll lần 41/100
+2026-03-11 20:54:40 [DEBUG]     [Trace] HTML quét được 0 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 0.
+2026-03-11 20:54:40 [DEBUG]   [Debug] Tìm thấy 0 bài viết trên màn hình.
+2026-03-11 20:54:40 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:54:40 [INFO] 📜 Scroll lần 42/100
+2026-03-11 20:54:40 [DEBUG]     [Trace] HTML quét được 1 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 1.
+2026-03-11 20:54:40 [DEBUG]   [Debug] Tìm thấy 1 bài viết trên màn hình.
+2026-03-11 20:54:40 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Thủ tướng Phạm Văn Đồng là một nhà lãnh đạo xuất sắc, một nhà văn hóa lớn, một chính khách lỗi lạc. Người con ưu tú của núi Ấn sông Trà không chỉ để lại dấu ấn sâu đậm … Xem thêm
+--------------------------------------------------
+2026-03-11 20:54:50 [INFO]   📊 Quét thêm 1 bài (Tổng: 34 đã quét | 0 khớp)
+2026-03-11 20:54:51 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:54:51 [INFO] 📜 Scroll lần 43/100
+2026-03-11 20:54:51 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 20:54:51 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 20:54:51 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Chuyên mục “Giai điệu Niềm tin - Hướng về Ngày bầu cử”… Xem thêm
+--------------------------------------------------
+2026-03-11 20:55:01 [INFO]   📊 Quét thêm 1 bài (Tổng: 35 đã quét | 0 khớp)
+2026-03-11 20:55:02 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:55:02 [INFO] 📜 Scroll lần 44/100
+2026-03-11 20:55:02 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:55:02 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:55:02 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Đồng chí Phạm Văn Đồng: Nhà chính trị, ngoại giao, nhà văn hóa lớn của Đảng và dân tộc… Xem thêm
+--------------------------------------------------
+2026-03-11 20:55:12 [INFO]   📊 Quét thêm 1 bài (Tổng: 36 đã quét | 0 khớp)
+2026-03-11 20:55:13 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:55:13 [INFO] 📜 Scroll lần 45/100
+2026-03-11 20:55:13 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 20:55:13 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 20:55:13 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:55:13 [INFO] 📜 Scroll lần 46/100
+2026-03-11 20:55:13 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:55:13 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:55:13 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Đồng chí Phạm Văn Đồng: Nhà chính trị, ngoại giao, nhà văn hóa lớn của Đảng và dân tộc
+9… Xem thêm
+--------------------------------------------------
+2026-03-11 20:55:23 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Kỷ niệm 120 năm Ngày sinh Thủ tướng Phạm Văn Đồng
+T… Xem thêm
+--------------------------------------------------
+2026-03-11 20:55:33 [INFO]   📊 Quét thêm 2 bài (Tổng: 38 đã quét | 0 khớp)
+2026-03-11 20:55:34 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:55:34 [INFO] 📜 Scroll lần 47/100
+2026-03-11 20:55:34 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:55:34 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:55:35 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:55:35 [INFO] 📜 Scroll lần 48/100
+2026-03-11 20:55:35 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 20:55:35 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 20:55:35 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Sáng 1/3/2026, Thủ tướng Phạm Minh Chính dự Lễ kỷ niệm 120 năm Ngày sinh Thủ tướng Phạm Văn Đồng (1/3/1906 - 2026), tại Khu lưu niệm Thủ tướng Phạm Văn Đồng ở xã Mộ … Xem thêm
+--------------------------------------------------
+2026-03-11 20:55:45 [INFO]   📊 Quét thêm 1 bài (Tổng: 39 đã quét | 0 khớp)
+2026-03-11 20:55:45 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:55:45 [INFO] 📜 Scroll lần 49/100
+2026-03-11 20:55:45 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 20:55:45 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 20:55:45 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Tích cực hưởng ứng tham gia cuộc thi trực tuyến tìm hiểu về Cuộc bầu cử đại biểu Quốc hội và HĐND các cấp
+--------------------------------------------------
+2026-03-11 20:55:55 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+CUỘC THI TRỰC TUYẾN TÌM HIỂU VỀ BẦU CỬ ĐẠI BIỂU QUỐC HỘI KHÓA XVI VÀ HĐND CÁC CẤP, NHIỆM KỲ 2026 – 2031   
+-----… Xem thêm
+--------------------------------------------------
+2026-03-11 20:56:05 [INFO]   📊 Quét thêm 2 bài (Tổng: 41 đã quét | 0 khớp)
+2026-03-11 20:56:06 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:56:06 [INFO] 📜 Scroll lần 50/100
+2026-03-11 20:56:06 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:56:06 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:56:07 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:56:07 [INFO] 📜 Scroll lần 51/100
+2026-03-11 20:56:07 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:56:07 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:56:07 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Suốt cuộc đời vì dân, vì nước, Thủ tướng Phạm Văn Đồng luôn dành cho Quảng Ngãi tình cảm sâu nặng và những lời căn dặn tâm huyết. Khắc ghi lời Bác, Đảng bộ, chính quyền… Xem thêm
+--------------------------------------------------
+2026-03-11 20:56:17 [INFO]   📊 Quét thêm 1 bài (Tổng: 42 đã quét | 0 khớp)
+2026-03-11 20:56:19 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:56:19 [INFO] 📜 Scroll lần 52/100
+2026-03-11 20:56:19 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:56:19 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:56:19 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Ủy ban Bầu cử tỉnh Quảng Ngãi đã lập và công bố danh sách chính thức 109 người ứng cử đại biểu HĐND tỉnh khoá XIV, nhiệm kỳ 2026 - 2031. … Xem thêm
+--------------------------------------------------
+2026-03-11 20:56:29 [INFO]   📊 Quét thêm 1 bài (Tổng: 43 đã quét | 0 khớp)
+2026-03-11 20:56:29 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:56:29 [INFO] 📜 Scroll lần 53/100
+2026-03-11 20:56:30 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 20:56:30 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 20:56:30 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+KỶ NIỆM 120 NĂM NGÀY SINH ĐỒNG CHÍ PHẠM VĂN ĐỒNG
+ Phạm Văn Đồng - Nhà lãnh đạo có uy tín lớn của Đảng và Nhân dân. 
+Phạm… Xem thêm
+--------------------------------------------------
+2026-03-11 20:56:40 [INFO]   📊 Quét thêm 1 bài (Tổng: 44 đã quét | 0 khớp)
+2026-03-11 20:56:40 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:56:40 [INFO] 📜 Scroll lần 54/100
+2026-03-11 20:56:40 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:56:40 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:56:41 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:56:41 [INFO] 📜 Scroll lần 55/100
+2026-03-11 20:56:41 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 20:56:41 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 20:56:41 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Phạm Văn Đồng - Nhà lãnh đạo có uy tín lớn của Đảng và Nhân dân. 
+P… Xem thêm
+--------------------------------------------------
+2026-03-11 20:56:51 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+  ĐẢNG BỘ, CHÍNH QUYỀN VÀ NHÂN DÂN TỈNH QUẢNG NGÃI HỌC TẬP, LÀM THEO TẤM GƯƠNG ĐẠO ĐỨC CÁCH MẠNG CỦA ĐỒNG CHÍ PHẠM VĂN ĐỒNG
+Đ… Xem thêm
+--------------------------------------------------
+2026-03-11 20:57:01 [INFO]   📊 Quét thêm 2 bài (Tổng: 46 đã quét | 0 khớp)
+2026-03-11 20:57:02 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 20:57:02 [INFO] 📜 Scroll lần 56/100
+2026-03-11 20:57:02 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 20:57:02 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 20:57:02 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP CỦA NHÀ VĂN HÓA LỚN PHẠM VĂN ĐỒNG
+Đ… Xem thêm
+--------------------------------------------------
+2026-03-11 20:57:12 [INFO] 
+  🎯 TÌM THẤY BÀI MỚI! (Bài #47) | Hằng Nguyễn
+2026-03-11 20:57:12 [INFO]      🔗 Link: https://www.facebook.com/photo/?fbid=1353831333450630&set=pcb.1353831740117256&__cft__[0]=AZZKhF2tPbML8gjBCuxvp605K2B3h6rgEcAv4nWjZBotCdNctmNvHFrOA78t30cVet2JRYvyHtPTGJfYlhhTy2ivDeCXy3nf68mYS3HzxjSzoo26Khn_eElHaLdp-5PI_NgDzKDb3kAFrYT-ndt8or63vW2kbntKT60yUlPfgDyd4cA1DwFtnmswhnHneLfxat-SUNuZEwrU4BSkQgUwJgnVUT-EpXjX2iMGAggZTIy3DA&__tn__=*b0H-y-R
+2026-03-11 20:57:12 [INFO]      📝 " CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP CỦA NHÀ VĂN HÓA LỚN PHẠM VĂN ĐỒNG Đ… Xem thêm..."
+2026-03-11 20:57:12 [INFO]      👍 Reactions: 4 | 💬 Comments: 0 | 🔄 Shares: 0
+2026-03-11 20:57:12 [INFO] 
+  🛑 Đã tìm thấy bài post trùng khớp! Dừng lướt và lưu vào file output...
+2026-03-11 20:57:13 [INFO]   🔗 [Cập nhật Link] Lấy được Link chuẩn: https://www.facebook.com/groups/441817263305620/posts/210776...
+2026-03-11 20:57:13 [INFO]   🖱️  Đã CLICK CHUỘT PHẢI vào thẻ thời gian của bài viết trên trình duyệt!
+2026-03-11 20:57:13 [INFO]   🔄 Đang gọi API convert link sang dạng ID...
+2026-03-11 20:57:13 [INFO]   ✅ Đã convert link thành công: https://www.facebook.com/2107760883377908
+2026-03-11 20:57:13 [INFO] 
+============================================================
+2026-03-11 20:57:13 [INFO] 📊 KẾT QUẢ: 1 bài chứa "CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP"
+2026-03-11 20:57:13 [INFO] ============================================================
+2026-03-11 20:57:13 [INFO] 
+────────────────────────────────────────
+2026-03-11 20:57:13 [INFO] Bài #1
+2026-03-11 20:57:13 [INFO]   👤 Tác giả:   Hằng Nguyễn
+2026-03-11 20:57:13 [INFO]   📝 Nội dung:  CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP CỦA NHÀ VĂN HÓA LỚN PHẠM VĂN ĐỒNG Đ… Xem thêm...
+2026-03-11 20:57:13 [INFO]   👍 Reactions: 4
+2026-03-11 20:57:13 [INFO]   💬 Comments:  0
+2026-03-11 20:57:13 [INFO]   🔄 Shares:    0
+2026-03-11 20:57:13 [INFO]   🔗 Link:      https://www.facebook.com/2107760883377908
+2026-03-11 20:57:13 [INFO] 
+💾 Đã lưu vào: ./output/fb_CỐT_CÁCH_THANH_TAO__TRÍ_TUỆ_MẪ_20260311_205713.json
+2026-03-11 21:01:53 [INFO] ✅ Hoàn tất!
+2026-03-11 21:01:55 [INFO] 🤖 Tiện ích LLM Check: ĐÃ BẬT (Local Proxy - Gemini 3.1 Pro)
+2026-03-11 21:01:55 [INFO] ============================================================
+2026-03-11 21:01:55 [INFO] 🔍 CRAWL FACEBOOK PAGE - TÌM POST THEO TỪ KHÓA v2
+2026-03-11 21:01:55 [INFO]    🛡️  Stealth Mode | 📖 Click Xem thêm
+2026-03-11 21:01:55 [INFO] ============================================================
+2026-03-11 21:01:55 [INFO] 
+============================================================
+2026-03-11 21:01:55 [INFO]   📌 Page: https://www.facebook.com/groups/1006806534686298
+2026-03-11 21:01:55 [INFO]   📌 Từ khóa: "CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP"
+2026-03-11 21:01:55 [INFO]   📌 Scroll: 100 lần
+2026-03-11 21:01:55 [INFO]   📌 Max: 50 bài
+2026-03-11 21:01:55 [INFO] ============================================================
+2026-03-11 21:01:55 [INFO] 
+🌐 Đang mở trình duyệt (stealth)...
+2026-03-11 21:01:56 [INFO]   🔗 Đang truy cập: https://www.facebook.com/groups/1006806534686298
+2026-03-11 21:02:00 [INFO]   🔍 Đang scale trang web về 60% để nhìn được nhiều bài hơn...
+2026-03-11 21:02:01 [INFO]   ✅ Đã đăng nhập!
+2026-03-11 21:02:01 [INFO] 
+============================================================
+2026-03-11 21:02:01 [INFO] 📡 BẮT ĐẦU CRAWL - Từ khóa: "CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP"
+2026-03-11 21:02:01 [INFO] ============================================================
+2026-03-11 21:02:01 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:02:01 [INFO] 📜 Scroll lần 1/100
+2026-03-11 21:02:01 [DEBUG]     [Trace] HTML quét được 0 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 0.
+2026-03-11 21:02:01 [DEBUG]   [Debug] Tìm thấy 0 bài viết trên màn hình.
+2026-03-11 21:02:02 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:02:02 [INFO] 📜 Scroll lần 2/100
+2026-03-11 21:02:02 [DEBUG]     [Trace] HTML quét được 0 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 0.
+2026-03-11 21:02:02 [DEBUG]   [Debug] Tìm thấy 0 bài viết trên màn hình.
+2026-03-11 21:02:03 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:02:03 [INFO] 📜 Scroll lần 3/100
+2026-03-11 21:02:03 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:02:03 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:02:03 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ CÔNG AN XÃ ĐĂK TỜ KAN TRIỂN KHAI CÔNG TÁC BẢO ĐẢM ANTT BẦU CỬ ĐẠI BIỂU QUỐC HỘI KHÓA XVI VÀ ĐẠI BIỂU HĐND CÁC CẤP NHIỆM KỲ 2026 - 2031 
+ … Xem thêm
+--------------------------------------------------
+2026-03-11 21:02:13 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Ý Đảng, lòng dân trong kỷ nguyên vươn mình
+ Đảng ta là Đảng lãnh đạo, tất cả cán bộ từ trung ương xuống địa phương, bất kỳ cấp nào và ngành nào đều phải là người đầy tớ trung thành của nhân dân. Do vậy, phát huy “ý Đảng, lòng dân”, là cội nguồn sức mạnh, niềm tin chiến lược, là điều kiện tiên quyết để phát triển đất nước trong kỷ nguyên mới.
+Chủ tịch Hồ Chí Minh nhấn mạnh: “Dễ trăm lần không dân cũng chịu, khó vạn lần dân liệu cũ… Xem thêm
+--------------------------------------------------
+2026-03-11 21:02:23 [INFO]   📊 Quét thêm 2 bài (Tổng: 2 đã quét | 0 khớp)
+2026-03-11 21:02:23 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:02:23 [INFO] 📜 Scroll lần 4/100
+2026-03-11 21:02:23 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:02:23 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:02:23 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Ngăn chặn các thủ đoạn chống phá ngày bầu cử
+Bầu cử đại biểu Quốc hội khóa XVI và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2026-2031 là sự kiện chính trị trọng đại của đất nước, thể hiện quyền làm chủ của Nhân dân, khẳng định bản chất Nhà nước pháp quyền xã hội chủ nghĩa của Nhân dân, do Nhân dân và vì Nhân dân.
+Trong bối cảnh toàn Đảng, toàn dân, toàn quân đang tích cực chuẩn bị cho ngày hội lớn, các thế lực thù địch, phần tử phản động và cơ hội chính trị gia tăng hoạt … Xem thêm
+--------------------------------------------------
+2026-03-11 21:02:33 [INFO]   📊 Quét thêm 1 bài (Tổng: 3 đã quét | 0 khớp)
+2026-03-11 21:02:34 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:02:34 [INFO] 📜 Scroll lần 5/100
+2026-03-11 21:02:34 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:02:34 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:02:34 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Quy trình bầu cử ngày 15.3.2026… Xem thêm
+--------------------------------------------------
+2026-03-11 21:02:44 [INFO]   📊 Quét thêm 1 bài (Tổng: 4 đã quét | 0 khớp)
+2026-03-11 21:02:44 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:02:44 [INFO] 📜 Scroll lần 6/100
+2026-03-11 21:02:44 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:02:44 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:02:44 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ CÔNG AN XÃ ĐĂK TỜ KAN THAM GIA LỄ GIAO NHẬN CHIẾN SĨ THỰC HIỆN NGHĨA VỤ CÔNG AN NHÂN DÂN NĂM 2026 
+Sán… Xem thêm
+--------------------------------------------------
+2026-03-11 21:02:54 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Báo và Phát thanh, Truyền hình Quảng Ngãi trân trọng giới thiệu chương trình hành động của ứng cử viên đại biểu HĐND tỉnh Quảng Ngãi khoá XIV, nhiệm kỳ 2026 - … Xem thêm
+--------------------------------------------------
+2026-03-11 21:03:04 [INFO]   📊 Quét thêm 2 bài (Tổng: 6 đã quét | 0 khớp)
+2026-03-11 21:03:05 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:03:05 [INFO] 📜 Scroll lần 7/100
+2026-03-11 21:03:05 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 21:03:05 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 21:03:05 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ [Infographic]. Chương trình hành động của những người ứng cử đại biểu HĐND tỉnh Quảng Ngãi khoá XIV, nhiệm kỳ 2026 - 2031 tại Đơn vị bầu cử số 18
+h… Xem thêm
+--------------------------------------------------
+2026-03-11 21:03:15 [INFO]   📊 Quét thêm 1 bài (Tổng: 7 đã quét | 0 khớp)
+2026-03-11 21:03:17 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:03:17 [INFO] 📜 Scroll lần 8/100
+2026-03-11 21:03:17 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 21:03:17 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 21:03:17 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ 15/3/2026 - Ngày hội non sông và kỳ vọng của cử tri
+Ngày 15/3/2026, cử tri cả nước sẽ tham gia bầu cử đại biểu Quốc hội khóa XVI và đại biểu Hội đồng nhân dân (HĐND) các cấp nhiệm kỳ 2026-2031. Đây là đợt sinh hoạt chính trị đặc biệt quan trọng, thể hiện quyền làm chủ của nhân dân thông qua lá phiếu lựa chọn những đại biểu đại diện cho ý chí, nguyện vọng của dân tộc trong giai đoạn phát triển mới.
+Tại Hội nghị toàn quốc triển khai công tác bầu cử ngày 15/11/2025, Tổng Bí… Xem thêm
+--------------------------------------------------
+2026-03-11 21:03:27 [INFO]   📊 Quét thêm 1 bài (Tổng: 8 đã quét | 0 khớp)
+2026-03-11 21:03:28 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:03:28 [INFO] 📜 Scroll lần 9/100
+2026-03-11 21:03:28 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 21:03:28 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 21:03:28 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Từ lá phiếu lịch sử năm 1946 đến khát vọng hùng cường
+Ngày 6/1/1946, lần đầu tiên Nhân dân Việt Nam trực tiếp bỏ phiếu bầu ra Quốc hội của mình. Lá phiếu của ngày Tổng tuyển cử đầu tiên ấy không chỉ bầu ra Quốc hội khóa I, mà còn xác lập nền tảng chính danh cho Nhà nước Việt Nam mới, trong đó Quốc hội giữ vai trò trung tâm trong việc thể chế hóa ý chí và nguyện vọng của nhân dân, biến hành động thành những giá trị phát triển bền vững cho đất nước và vì hạnh phúc ấm no của… Xem thêm
+--------------------------------------------------
+2026-03-11 21:03:38 [INFO]   📊 Quét thêm 1 bài (Tổng: 9 đã quét | 0 khớp)
+2026-03-11 21:03:38 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:03:38 [INFO] 📜 Scroll lần 10/100
+2026-03-11 21:03:38 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 21:03:38 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 21:03:38 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+NHỮNG NGUYÊN TẮC BẦU CỬ ĐẠI BIỂU QUỐC HỘI, ĐẠI BIỂU HĐND … Xem thêm
+--------------------------------------------------
+2026-03-11 21:03:48 [INFO]   📊 Quét thêm 1 bài (Tổng: 10 đã quét | 0 khớp)
+2026-03-11 21:03:49 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:03:49 [INFO] 📜 Scroll lần 11/100
+2026-03-11 21:03:49 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:03:49 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:03:50 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:03:50 [INFO] 📜 Scroll lần 12/100
+2026-03-11 21:03:50 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:03:50 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:03:50 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ ĐOÀN XÃ ĐĂK TỜ KAN TỔ CHỨC LỄ RA QUÂN THÁNG THANH NIÊN NĂM 2026 
+Sáng ngày 04/3/2026, tại Nhà Rông thôn La Giông, BCH Đoàn xã Đăk Tờ Kan đã tổ chức Lễ khởi động Thán… Xem thêm
+--------------------------------------------------
+2026-03-11 21:04:00 [INFO]   📊 Quét thêm 1 bài (Tổng: 11 đã quét | 0 khớp)
+2026-03-11 21:04:00 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:04:00 [INFO] 📜 Scroll lần 13/100
+2026-03-11 21:04:00 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:04:00 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:04:00 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+BAN CHẤP HÀNH ĐOÀN THANH NIÊN CỘNG SẢN HỒ CHÍ MINH XÃ ĐĂK TỜ KAN TRAO HUY HIỆU ĐOÀN - GỬI NIỀM TIN VÀ KHÁT VỌNG TUỔI TRẺ
+… Xem thêm
+--------------------------------------------------
+2026-03-11 21:04:10 [INFO]   📊 Quét thêm 1 bài (Tổng: 12 đã quét | 0 khớp)
+2026-03-11 21:04:11 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:04:11 [INFO] 📜 Scroll lần 14/100
+2026-03-11 21:04:11 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:04:11 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:04:12 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:04:12 [INFO] 📜 Scroll lần 15/100
+2026-03-11 21:04:12 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:04:12 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:04:12 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:04:12 [INFO] 📜 Scroll lần 16/100
+2026-03-11 21:04:12 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:04:12 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:04:12 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Bầu cử là quyền và nghĩa vụ của công dân
+Quyền bầu cử là quyền cơ bản của công dân theo quy định của pháp luật thực hiện quyền lựa chọn người đại biểu của mình vào cơ quan quyền lực nhà nước. Thông qua bầu cử, công dân trực tiếp bỏ phiếu bầu người đại diện cho ý chí, nguyện vọng và quyền làm chủ của mình, thay mặt mình thực hiện quyền lực nhà nước, góp phần thiết lập bộ máy nhà nước để tiến hành các hoạt động quản lý xã hội. Vì vậy, thực hiện bầu cử là trách nhiệm của côn… Xem thêm
+--------------------------------------------------
+2026-03-11 21:04:22 [INFO]   📊 Quét thêm 1 bài (Tổng: 13 đã quét | 0 khớp)
+2026-03-11 21:04:23 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:04:23 [INFO] 📜 Scroll lần 17/100
+2026-03-11 21:04:23 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:04:23 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:04:23 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Uỷ ban Mặt trận Tổ Quốc Việt Nam xã Đăk Tờ Kan tổ chức Hội nghị Tiếp xúc cửa tri với người ứng cử Đại biểu Hội đồng nhân dân xã nhiệm kỳ 2026-203 tại Tổ bầu cử số 10, đơn vị bầu cử số 6 ( Thôn Măng Lỡ - Ngọc Năng 2).
+--------------------------------------------------
+2026-03-11 21:04:33 [INFO]   📊 Quét thêm 1 bài (Tổng: 14 đã quét | 0 khớp)
+2026-03-11 21:04:34 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:04:34 [INFO] 📜 Scroll lần 18/100
+2026-03-11 21:04:34 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:04:34 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:04:35 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:04:35 [INFO] 📜 Scroll lần 19/100
+2026-03-11 21:04:35 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:04:35 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:04:35 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+GIÁM SÁT CÔNG TÁC CHUẨN BỊ BẦU CỬ TẠI XÃ ĐĂK TỜ KAN
+Sáng ngày 03/03/2025 Ủy viên Ban Thường vụ Tỉnh uỷ, Phó Chủ tịch HĐND tỉnh NGUYỄN THẾ HẢI, Ủy viên Ủy Ban bầu cử tỉnh, Trưởng đoàn công tác số 03 đã làm việc tại xã Đăk Tờ Kan để giám sát công tác chuẩn bị, tổ chức và thực hiện cuộc bầu cử đại biểu Quốc hội khoá XVI và bầu cử đại biểu HĐND các cấp nhiệm kỳ 2026-2031. Cùng đi có lãnh đạo Sở Nội vụ.
+Tại buổi làm việc, Ủy viên Ban Thường vụ Tỉnh uỷ, Phó Chủ tịch HĐND t… Xem thêm
+--------------------------------------------------
+2026-03-11 21:04:45 [INFO]   📊 Quét thêm 1 bài (Tổng: 15 đã quét | 0 khớp)
+2026-03-11 21:04:45 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:04:45 [INFO] 📜 Scroll lần 20/100
+2026-03-11 21:04:45 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:04:45 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:04:45 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+UBND XÃ ĐĂK TỜ KAN TỔ CHỨC GẶP MẶT, TIỄN CÔNG DÂN LÊN ĐƯỜNG NHẬP NGŨ NĂM 2026
+Thực hiện Quyết định số 416/QĐ-UBND ngày 05/02/2026 của UBND tỉnh Quảng Ngãi về việc giao chỉ tiêu gọi công dân nhập ngũ năm 2026; Quyết định số 196/QĐ-UBND ngày 07/02/2026 của Chủ tịch UBND xã Đăk Tờ Kan về việc gọi công dân nhập ngũ năm 2026; đồng thời triển khai Kế hoạch số 05/KH-HĐNVQS ngày 24/02/2026 của Hội đồng Nghĩa vụ quân sự xã, chiều ngày 02/3/2026, tại Hội trường UBND xã (thôn M… Xem thêm
+--------------------------------------------------
+2026-03-11 21:04:55 [INFO]   📊 Quét thêm 1 bài (Tổng: 16 đã quét | 0 khớp)
+2026-03-11 21:04:56 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:04:56 [INFO] 📜 Scroll lần 21/100
+2026-03-11 21:04:56 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:04:56 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:04:57 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:04:57 [INFO] 📜 Scroll lần 22/100
+2026-03-11 21:04:57 [DEBUG]     [Trace] HTML quét được 1 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 1.
+2026-03-11 21:04:57 [DEBUG]   [Debug] Tìm thấy 1 bài viết trên màn hình.
+2026-03-11 21:04:57 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:04:57 [INFO] 📜 Scroll lần 23/100
+2026-03-11 21:04:57 [DEBUG]     [Trace] HTML quét được 1 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 1.
+2026-03-11 21:04:57 [DEBUG]   [Debug] Tìm thấy 1 bài viết trên màn hình.
+2026-03-11 21:04:57 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ ĐỒNG CHÍ PHẠM VĂN ĐỒNG - NGƯỜI CON ƯU TÚ CỦA QUÊ HƯƠNG QUẢNG NGÃI 
+Đồng chí Phạm Văn Đồng là nhà lãnh đạo xuất sắc của Đảng, Nhà nước và cách mạng Việt Nam, người học trò xuất sắc và gần gũi của Chủ tịch Hồ Chí Minh, người con ưu tú của quê hương Quảng Ngãi.
+ Từ người thanh niên yêu nước đến người chiến sĩ cộng sản kiên trung, người học trò xuất sắc, cộng sự gần gũi của Chủ tịch Hồ Chí Minh
+Nh… Xem thêm
+--------------------------------------------------
+2026-03-11 21:05:07 [INFO]   📊 Quét thêm 1 bài (Tổng: 17 đã quét | 0 khớp)
+2026-03-11 21:05:08 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:05:08 [INFO] 📜 Scroll lần 24/100
+2026-03-11 21:05:08 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 21:05:08 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 21:05:08 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+https://baoquangngai.vn/de-xuat-nhieu-giai-phap-phat...
+--------------------------------------------------
+2026-03-11 21:05:18 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Sáng 1/3/2026, Thủ tướng Phạm Minh Chính dự Lễ kỷ niệm 120 năm Ngày sinh Thủ tướng Phạm Văn Đồng (1/3/1906 - 2026), tại Khu lưu niệm Thủ tướng Phạm Văn Đồng ở xã Mộ Đức, tỉnh Quảng Ngãi.
+#TTXVN #kyniem120nam #PhạmVănĐồng #VietNam #QuangNgai #NLX #BXN
+--------------------------------------------------
+2026-03-11 21:05:28 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+  ĐẢNG BỘ, CHÍNH QUYỀN VÀ NHÂN DÂN TỈNH QUẢNG NGÃI HỌC TẬP, LÀM THEO TẤM GƯƠNG ĐẠO ĐỨC CÁCH MẠNG CỦA ĐỒNG CHÍ PHẠM VĂN ĐỒNG
+Đồng chí Phạm Văn Đồng (1-3-1906 - 29-4-2000) là người học trò xuất sắc của Chủ tịch Hồ Chí Minh, người con ưu tú của quê hương Quảng Ngãi. Trong quá trình hoạt động cách mạng hơn 70 năm của mình, đồng chí đã để lại dấu ấn sâu đậm không chỉ trên lĩnh vực chính trị, ngoại giao, văn hóa, mà còn ở phương diện đạo… Xem thêm
+--------------------------------------------------
+2026-03-11 21:05:38 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Nghị quyết số 79 của Bộ Chính trị: Bệ phóng thể chế cho kinh tế nhà nước
+Nghị quyết số 79-NQ/TW của Bộ Chính trị về phát triển kinh tế nhà nước đã mở ra không gian và tạo động lực mới để thúc đẩy khu vực kinh tế nhà nước thật sự trở thành nền tảng vững chắc, bảo đảm tự chủ chiến lược, tự cường và sức cạnh tranh toàn diện của nền kinh tế.
+Là thành phần đặc biệt quan trọng của nền kinh tế thị trường định hướng xã hội chủ nghĩa, việc phát triển khu vực kinh tế nhà nước thật… Xem thêm
+--------------------------------------------------
+2026-03-11 21:05:48 [INFO]   📊 Quét thêm 4 bài (Tổng: 21 đã quét | 0 khớp)
+2026-03-11 21:05:49 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:05:49 [INFO] 📜 Scroll lần 25/100
+2026-03-11 21:05:49 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 21:05:49 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 21:05:49 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Sáng 1/3/2026, Thủ tướng Phạm Minh Chính dự Lễ kỷ niệm 120 năm Ngày sinh Thủ tướng Phạm Văn Đồng (1/3/1906 - 2026), tại Khu lưu niệm Thủ tướng Phạm Văn Đồng ở xã Mộ … Xem thêm
+--------------------------------------------------
+2026-03-11 21:05:59 [INFO]   📊 Quét thêm 1 bài (Tổng: 22 đã quét | 0 khớp)
+2026-03-11 21:05:59 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:05:59 [INFO] 📜 Scroll lần 26/100
+2026-03-11 21:05:59 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 21:05:59 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 21:05:59 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Đồng chí Phạm Văn Đồng: Nhà chính trị, ngoại giao, nhà văn hóa lớn của Đảng và dân tộc
+94 tuổi đời, 75 năm hoạt động cách mạng liên tục, 41 năm là Ủy viên Trung ương Đảng, 35 năm là Ủy viên Bộ Chính trị, 32 năm là Thủ tướng Chính phủ, 10 năm là Cố vấn Ban Chấp hành Trung ương Đảng, đại biểu Quốc hội từ khóa I đến khóa VII (1946-1987), đồng chí Phạm Văn Đồng đã có những cống hiến to lớn cho sự nghiệp cách mạng của Đảng và dân tộc.
+Đồng chí là nhà lãnh đạo có uy tín lớn, nhà … Xem thêm
+--------------------------------------------------
+2026-03-11 21:06:09 [INFO]   📊 Quét thêm 1 bài (Tổng: 23 đã quét | 0 khớp)
+2026-03-11 21:06:10 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:06:10 [INFO] 📜 Scroll lần 27/100
+2026-03-11 21:06:10 [DEBUG]     [Trace] HTML quét được 6 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 6.
+2026-03-11 21:06:10 [DEBUG]   [Debug] Tìm thấy 6 bài viết trên màn hình.
+2026-03-11 21:06:10 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+  [Trực tiếp] Lễ Kỷ niệm 120 năm Ngày sinh Thủ tướng Phạm Văn Đồng (01/3/1906-01/3/2026)
+--------------------------------------------------
+2026-03-11 21:06:20 [INFO]   📊 Quét thêm 1 bài (Tổng: 24 đã quét | 0 khớp)
+2026-03-11 21:06:21 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:06:21 [INFO] 📜 Scroll lần 28/100
+2026-03-11 21:06:21 [DEBUG]     [Trace] HTML quét được 6 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 6.
+2026-03-11 21:06:21 [DEBUG]   [Debug] Tìm thấy 6 bài viết trên màn hình.
+2026-03-11 21:06:21 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Uỷ ban nhân dân xã Đăk Tờ Kan triển khai Niêm yết tiểu sử tóm tắt những người ứng cử Đại biểu Quốc hội Khoá XVI và Đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2026-2031 đồng loạt tại các khu vực bỏ phiếu trên địa bàn xã.
+--------------------------------------------------
+2026-03-11 21:06:31 [INFO]   📊 Quét thêm 1 bài (Tổng: 25 đã quét | 0 khớp)
+2026-03-11 21:06:32 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:06:32 [INFO] 📜 Scroll lần 29/100
+2026-03-11 21:06:32 [DEBUG]     [Trace] HTML quét được 6 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 6.
+2026-03-11 21:06:32 [DEBUG]   [Debug] Tìm thấy 6 bài viết trên màn hình.
+2026-03-11 21:06:32 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ ĐĂK TỜ KAN TỔ CHỨC HỘI NGHỊ TIẾP XÚC CỬ TRI VỚI NGƯỜI ỨNG CỬ ĐẠI BIỂU QUỐC HỘI KHÓA XVI VÀ ĐẠI BIỂU HĐND TỈNH NHIỆM KỲ 2026–2031
+Thực hiện Kế hoạch số 33/KH-MTTQ-BTT ngày 13/02/2026 và các Thông báo của Ban Thường trực Ủy ban MTTQ Việt Nam tỉnh về việc tổ chức hội nghị tiếp xúc giữa cử tri với người ứng cử đại biểu Quốc hội khóa XVI và người ứng cử đại biểu Hội đồng nhân dân tỉnh nhiệm kỳ 2026–2031, Ban Thường trực Ủy ban MTTQ Vi… Xem thêm
+--------------------------------------------------
+2026-03-11 21:06:42 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Phạm Văn Đồng - Nhà lãnh đạo có uy tín lớn của Đảng và Nhân dân
+Phạm Văn Đồng, bí danh là Tô, sinh ngày 1/3/1906, tại xã Đức Tân, huyện Mộ Đức, tỉnh Quảng Ngãi (nay là xã Mộ Đức, tỉnh Quảng Ngãi). Ông là một trong những học trò xuất sắc nhất của Chủ tịch Hồ Chí Minh; người cộng sản kiên cường, mẫu mực; nhà lãnh đạo có uy tín lớn của Đảng, Nhà nước và Nhân dân ta. 
+Vào những năm đầu thế kỷ XX, khi còn là một thanh niên, đồng chí Phạm Văn Đồng đã sớm giác ngộ cách mạng, đã… Xem thêm
+--------------------------------------------------
+2026-03-11 21:06:52 [INFO]   📊 Quét thêm 2 bài (Tổng: 27 đã quét | 0 khớp)
+2026-03-11 21:06:52 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:06:52 [INFO] 📜 Scroll lần 30/100
+2026-03-11 21:06:52 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 21:06:52 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 21:06:52 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP CỦA NHÀ VĂN HÓA LỚN PHẠM VĂN ĐỒNG
+Đồng chí Phạm Văn Đồng là nhà lãnh đạo tài ba, đức độ, nhà văn hóa xuất sắc, mẫu mực của Đảng, Nhà nước và Nhân dân ta. Rất nhiều năm, ông giữ các cương vị Ủy viên Trung ương Đảng, Phó Thủ tướng Chính phủ kiêm Bộ trưởng Ngoại giao, Trưởng ban Đối ngoại Trung ương; 32 năm là Ủy viên Bộ Chính trị, Thủ tướng Chính phủ.
+Dù ở cương vị nào, trong hoàn cảnh nào, ông đều hết lòng, tận sức vì nước vì dân, chí … Xem thêm
+--------------------------------------------------
+2026-03-11 21:06:56 [DEBUG]     [LLM Debug] Result: True
+2026-03-11 21:06:56 [INFO] 
+  🎯 TÌM THẤY BÀI MỚI! (Bài #28) | Ngố Rừng
+2026-03-11 21:06:56 [INFO]      🔗 Link: https://www.facebook.com/photo/?fbid=2163595317715633&set=pcb.1172912414742375&__cft__[0]=AZZogYQZCMtqDm-0RmUmetxh3GoFo0peUC_Bh3Fd3ehZ8ky4NDjNFP92jP3WED3WJjGo7e3YW-IvJEqj8fiAbha9xoSWeUpZYrQSnD0wFkkIiHEOXmpXzUL_RMGYgghcf0S7_YoJyGilaBNXvuN8nonejF3S6MddF0GbYsjsvyFaHWmRCgrcW_NA10SvOrzYSy_jqwhLEIjXtdjVWaZ9xBjq&__tn__=*b0H-R
+2026-03-11 21:06:56 [INFO]      📝 " CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP CỦA NHÀ VĂN HÓA LỚN PHẠM VĂN ĐỒNG Đồng chí Phạm Văn Đồng là nh..."
+2026-03-11 21:06:56 [INFO]      👍 Reactions: 2 | 💬 Comments: 0 | 🔄 Shares: 0
+2026-03-11 21:06:56 [INFO] 
+  🛑 Đã tìm thấy bài post trùng khớp! Dừng lướt và lưu vào file output...
+2026-03-11 21:06:57 [INFO]   🔗 [Cập nhật Link] Lấy được Link chuẩn: https://www.facebook.com/groups/1006806534686298/posts/11729...
+2026-03-11 21:06:57 [INFO]   🖱️  Đã CLICK CHUỘT PHẢI vào thẻ thời gian của bài viết trên trình duyệt!
+2026-03-11 21:06:57 [INFO]   🔄 Đang gọi API convert link sang dạng ID...
+2026-03-11 21:06:58 [INFO]   ✅ Đã convert link thành công: https://www.facebook.com/1172912414742375
+2026-03-11 21:06:58 [INFO] 
+============================================================
+2026-03-11 21:06:58 [INFO] 📊 KẾT QUẢ: 1 bài chứa "CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP"
+2026-03-11 21:06:58 [INFO] ============================================================
+2026-03-11 21:06:58 [INFO] 
+────────────────────────────────────────
+2026-03-11 21:06:58 [INFO] Bài #1
+2026-03-11 21:06:58 [INFO]   👤 Tác giả:   Ngố Rừng
+2026-03-11 21:06:58 [INFO]   📝 Nội dung:  CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP CỦA NHÀ VĂN HÓA LỚN PHẠM VĂN ĐỒNG Đồng chí Phạm Văn Đồng là nhà lãnh đạo tài ba, đức độ, nhà văn hóa xuất sắc, mẫ...
+2026-03-11 21:06:58 [INFO]   👍 Reactions: 2
+2026-03-11 21:06:58 [INFO]   💬 Comments:  0
+2026-03-11 21:06:58 [INFO]   🔄 Shares:    0
+2026-03-11 21:06:58 [INFO]   🔗 Link:      https://www.facebook.com/1172912414742375
+2026-03-11 21:06:58 [INFO] 
+💾 Đã lưu vào: ./output/fb_CỐT_CÁCH_THANH_TAO__TRÍ_TUỆ_MẪ_20260311_210658.json
+2026-03-11 21:14:29 [INFO] ✅ Hoàn tất!
+2026-03-11 21:15:10 [INFO] 🤖 Tiện ích LLM Check: ĐÃ BẬT (Local Proxy - Gemini 3.1 Pro)
+2026-03-11 21:15:10 [INFO] ============================================================
+2026-03-11 21:15:10 [INFO] 🔍 CRAWL FACEBOOK PAGE - TÌM POST THEO TỪ KHÓA v2
+2026-03-11 21:15:10 [INFO]    🛡️  Stealth Mode | 📖 Click Xem thêm
+2026-03-11 21:15:10 [INFO] ============================================================
+2026-03-11 21:15:10 [INFO] 
+============================================================
+2026-03-11 21:15:10 [INFO]   📌 Page: https://www.facebook.com/groups/1006806534686298
+2026-03-11 21:15:10 [INFO]   📌 Từ khóa: "CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP"
+2026-03-11 21:15:10 [INFO]   📌 Scroll: 100 lần
+2026-03-11 21:15:10 [INFO]   📌 Max: 50 bài
+2026-03-11 21:15:10 [INFO] ============================================================
+2026-03-11 21:15:10 [INFO] 
+🌐 Đang mở trình duyệt (stealth)...
+2026-03-11 21:15:11 [INFO]   🔗 Đang truy cập: https://www.facebook.com/groups/1006806534686298
+2026-03-11 21:19:11 [INFO] ℹ️ Tiện ích LLM Check: tắt (Dùng keyword match cơ bản)
+2026-03-11 21:19:11 [INFO] ============================================================
+2026-03-11 21:19:11 [INFO] 🔍 CRAWL FACEBOOK PAGE - TÌM POST THEO TỪ KHÓA v2
+2026-03-11 21:19:11 [INFO]    🛡️  Stealth Mode | 📖 Click Xem thêm
+2026-03-11 21:19:11 [INFO] ============================================================
+2026-03-11 21:19:11 [INFO] 
+============================================================
+2026-03-11 21:19:11 [INFO]   📌 Page: https://www.facebook.com/groups/1006806534686298
+2026-03-11 21:19:11 [INFO]   📌 Từ khóa: "CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP"
+2026-03-11 21:19:11 [INFO]   📌 Scroll: 100 lần
+2026-03-11 21:19:11 [INFO]   📌 Max: 50 bài
+2026-03-11 21:19:11 [INFO] ============================================================
+2026-03-11 21:19:11 [INFO] 
+🌐 Đang mở trình duyệt (stealth)...
+2026-03-11 21:19:11 [INFO]   🔗 Đang truy cập: https://www.facebook.com/groups/1006806534686298
+2026-03-11 21:19:16 [INFO]   🔍 Đang scale trang web về 60% để nhìn được nhiều bài hơn...
+2026-03-11 21:19:17 [INFO]   ✅ Đã đăng nhập!
+2026-03-11 21:19:17 [INFO] 
+============================================================
+2026-03-11 21:19:17 [INFO] 📡 BẮT ĐẦU CRAWL - Từ khóa: "CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP"
+2026-03-11 21:19:17 [INFO] ============================================================
+2026-03-11 21:19:17 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:17 [INFO] 📜 Scroll lần 1/100
+2026-03-11 21:19:17 [DEBUG]     [Trace] HTML quét được 0 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 0.
+2026-03-11 21:19:17 [DEBUG]   [Debug] Tìm thấy 0 bài viết trên màn hình.
+2026-03-11 21:19:18 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:18 [INFO] 📜 Scroll lần 2/100
+2026-03-11 21:19:18 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:19:18 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:19:18 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ CÔNG AN XÃ ĐĂK TỜ KAN TRIỂN KHAI CÔNG TÁC BẢO ĐẢM ANTT BẦU CỬ ĐẠI BIỂU QUỐC HỘI KHÓA XVI VÀ ĐẠI BIỂU HĐND CÁC CẤP NHIỆM KỲ 2026 - 2031 
+ … Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:18 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Ý Đảng, lòng dân trong kỷ nguyên vươn mình
+ Đảng ta là Đảng lãnh đạo, tất cả cán bộ từ trung ương xuống địa phương, bất kỳ cấp nào và ngành nào đều phải là người đầy tớ trung thành của nhân dân. Do vậy, phát huy “ý Đảng, lòng dân”, là cội nguồn sức mạnh, niềm tin chiến lược, là điều kiện tiên quyết để phát triển đất nước trong kỷ nguyên mới.
+Chủ tịch Hồ Chí Minh nhấn mạnh: “Dễ trăm lần không dân cũng chịu, khó vạn lần dân liệu cũ… Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:18 [INFO]   📊 Quét thêm 2 bài (Tổng: 2 đã quét | 0 khớp)
+2026-03-11 21:19:19 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:19 [INFO] 📜 Scroll lần 3/100
+2026-03-11 21:19:19 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:19:19 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:19:19 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Ngăn chặn các thủ đoạn chống phá ngày bầu cử
+Bầu cử đại biểu Quốc hội khóa XVI và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2026-2031 là sự kiện chính trị trọng đại của đất nước, thể hiện quyền làm chủ của Nhân dân, khẳng định bản chất Nhà nước pháp quyền xã hội chủ nghĩa của Nhân dân, do Nhân dân và vì Nhân dân.
+Trong bối cảnh toàn Đảng, toàn dân, toàn quân đang tích cực chuẩn bị cho ngày hội lớn, các thế lực thù địch, phần tử phản động và cơ hội chính trị gia tăng hoạt … Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:19 [INFO]   📊 Quét thêm 1 bài (Tổng: 3 đã quét | 0 khớp)
+2026-03-11 21:19:21 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:21 [INFO] 📜 Scroll lần 4/100
+2026-03-11 21:19:21 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:19:21 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:19:21 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Quy trình bầu cử ngày 15.3.2026… Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:21 [INFO]   📊 Quét thêm 1 bài (Tổng: 4 đã quét | 0 khớp)
+2026-03-11 21:19:22 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:22 [INFO] 📜 Scroll lần 5/100
+2026-03-11 21:19:22 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:19:22 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:19:22 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ CÔNG AN XÃ ĐĂK TỜ KAN THAM GIA LỄ GIAO NHẬN CHIẾN SĨ THỰC HIỆN NGHĨA VỤ CÔNG AN NHÂN DÂN NĂM 2026 
+Sán… Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:22 [INFO]   📊 Quét thêm 1 bài (Tổng: 5 đã quét | 0 khớp)
+2026-03-11 21:19:23 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:23 [INFO] 📜 Scroll lần 6/100
+2026-03-11 21:19:23 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 21:19:23 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 21:19:23 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Báo và Phát thanh, Truyền hình Quảng Ngãi trân trọng giới thiệu chương trình hành động của ứng cử viên đại biểu HĐND tỉnh Quảng Ngãi khoá XIV, nhiệm kỳ 2026 - … Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:23 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ [Infographic]. Chương trình hành động của những người ứng cử đại biểu HĐND tỉnh Quảng Ngãi khoá XIV, nhiệm kỳ 2026 - 2031 tại Đơn vị bầu cử số 18
+h… Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:23 [INFO]   📊 Quét thêm 2 bài (Tổng: 7 đã quét | 0 khớp)
+2026-03-11 21:19:23 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:23 [INFO] 📜 Scroll lần 7/100
+2026-03-11 21:19:23 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 21:19:23 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 21:19:23 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ 15/3/2026 - Ngày hội non sông và kỳ vọng của cử tri
+Ngày 15/3/2026, cử tri cả nước sẽ tham gia bầu cử đại biểu Quốc hội khóa XVI và đại biểu Hội đồng nhân dân (HĐND) các cấp nhiệm kỳ 2026-2031. Đây là đợt sinh hoạt chính trị đặc biệt quan trọng, thể hiện quyền làm chủ của nhân dân thông qua lá phiếu lựa chọn những đại biểu đại diện cho ý chí, nguyện vọng của dân tộc trong giai đoạn phát triển mới.
+Tại Hội nghị toàn quốc triển khai công tác bầu cử ngày 15/11/2025, Tổng Bí… Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:23 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ ĐOÀN XÃ ĐĂK TỜ KAN TỔ CHỨC LỄ RA QUÂN THÁNG THANH NIÊN NĂM 2026 
+Sáng ngày 04/3/2026, tại Nhà Rông thôn La Giông, BCH Đoàn xã Đăk Tờ Kan đã tổ chức Lễ khởi động Thán… Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:23 [INFO]   📊 Quét thêm 2 bài (Tổng: 9 đã quét | 0 khớp)
+2026-03-11 21:19:24 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:24 [INFO] 📜 Scroll lần 8/100
+2026-03-11 21:19:24 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 21:19:24 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 21:19:24 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Từ lá phiếu lịch sử năm 1946 đến khát vọng hùng cường
+Ngày 6/1/1946, lần đầu tiên Nhân dân Việt Nam trực tiếp bỏ phiếu bầu ra Quốc hội của mình. Lá phiếu của ngày Tổng tuyển cử đầu tiên ấy không chỉ bầu ra Quốc hội khóa I, mà còn xác lập nền tảng chính danh cho Nhà nước Việt Nam mới, trong đó Quốc hội giữ vai trò trung tâm trong việc thể chế hóa ý chí và nguyện vọng của nhân dân, biến hành động thành những giá trị phát triển bền vững cho đất nước và vì hạnh phúc ấm no của… Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:24 [INFO]   📊 Quét thêm 1 bài (Tổng: 10 đã quét | 0 khớp)
+2026-03-11 21:19:25 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:25 [INFO] 📜 Scroll lần 9/100
+2026-03-11 21:19:25 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 21:19:25 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 21:19:25 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+NHỮNG NGUYÊN TẮC BẦU CỬ ĐẠI BIỂU QUỐC HỘI, ĐẠI BIỂU HĐND … Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:25 [INFO]   📊 Quét thêm 1 bài (Tổng: 11 đã quét | 0 khớp)
+2026-03-11 21:19:26 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:26 [INFO] 📜 Scroll lần 10/100
+2026-03-11 21:19:26 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 21:19:26 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 21:19:26 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+BAN CHẤP HÀNH ĐOÀN THANH NIÊN CỘNG SẢN HỒ CHÍ MINH XÃ ĐĂK TỜ KAN TRAO HUY HIỆU ĐOÀN - GỬI NIỀM TIN VÀ KHÁT VỌNG TUỔI TRẺ
+… Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:26 [INFO]   📊 Quét thêm 1 bài (Tổng: 12 đã quét | 0 khớp)
+2026-03-11 21:19:28 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:28 [INFO] 📜 Scroll lần 11/100
+2026-03-11 21:19:28 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:19:28 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:19:28 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:28 [INFO] 📜 Scroll lần 12/100
+2026-03-11 21:19:28 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:19:28 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:19:29 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:29 [INFO] 📜 Scroll lần 13/100
+2026-03-11 21:19:29 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:19:29 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:19:30 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:30 [INFO] 📜 Scroll lần 14/100
+2026-03-11 21:19:30 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:19:30 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:19:30 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Bầu cử là quyền và nghĩa vụ của công dân
+Quyền bầu cử là quyền cơ bản của công dân theo quy định của pháp luật thực hiện quyền lựa chọn người đại biểu của mình vào cơ quan quyền lực nhà nước. Thông qua bầu cử, công dân trực tiếp bỏ phiếu bầu người đại diện cho ý chí, nguyện vọng và quyền làm chủ của mình, thay mặt mình thực hiện quyền lực nhà nước, góp phần thiết lập bộ máy nhà nước để tiến hành các hoạt động quản lý xã hội. Vì vậy, thực hiện bầu cử là trách nhiệm của côn… Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:30 [INFO]   📊 Quét thêm 1 bài (Tổng: 13 đã quét | 0 khớp)
+2026-03-11 21:19:31 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:31 [INFO] 📜 Scroll lần 15/100
+2026-03-11 21:19:31 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:19:31 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:19:31 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Uỷ ban Mặt trận Tổ Quốc Việt Nam xã Đăk Tờ Kan tổ chức Hội nghị Tiếp xúc cửa tri với người ứng cử Đại biểu Hội đồng nhân dân xã nhiệm kỳ 2026-203 tại Tổ bầu cử số 10, đơn vị bầu cử số 6 ( Thôn Măng Lỡ - Ngọc Năng 2).
+--------------------------------------------------
+2026-03-11 21:19:31 [INFO]   📊 Quét thêm 1 bài (Tổng: 14 đã quét | 0 khớp)
+2026-03-11 21:19:31 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:31 [INFO] 📜 Scroll lần 16/100
+2026-03-11 21:19:31 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:19:31 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:19:31 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+GIÁM SÁT CÔNG TÁC CHUẨN BỊ BẦU CỬ TẠI XÃ ĐĂK TỜ KAN
+Sáng ngày 03/03/2025 Ủy viên Ban Thường vụ Tỉnh uỷ, Phó Chủ tịch HĐND tỉnh NGUYỄN THẾ HẢI, Ủy viên Ủy Ban bầu cử tỉnh, Trưởng đoàn công tác số 03 đã làm việc tại xã Đăk Tờ Kan để giám sát công tác chuẩn bị, tổ chức và thực hiện cuộc bầu cử đại biểu Quốc hội khoá XVI và bầu cử đại biểu HĐND các cấp nhiệm kỳ 2026-2031. Cùng đi có lãnh đạo Sở Nội vụ.
+Tại buổi làm việc, Ủy viên Ban Thường vụ Tỉnh uỷ, Phó Chủ tịch HĐND t… Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:31 [INFO]   📊 Quét thêm 1 bài (Tổng: 15 đã quét | 0 khớp)
+2026-03-11 21:19:32 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:32 [INFO] 📜 Scroll lần 17/100
+2026-03-11 21:19:32 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:19:32 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:19:32 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+UBND XÃ ĐĂK TỜ KAN TỔ CHỨC GẶP MẶT, TIỄN CÔNG DÂN LÊN ĐƯỜNG NHẬP NGŨ NĂM 2026
+Thực hiện Quyết định số 416/QĐ-UBND ngày 05/02/2026 của UBND tỉnh Quảng Ngãi về việc giao chỉ tiêu gọi công dân nhập ngũ năm 2026; Quyết định số 196/QĐ-UBND ngày 07/02/2026 của Chủ tịch UBND xã Đăk Tờ Kan về việc gọi công dân nhập ngũ năm 2026; đồng thời triển khai Kế hoạch số 05/KH-HĐNVQS ngày 24/02/2026 của Hội đồng Nghĩa vụ quân sự xã, chiều ngày 02/3/2026, tại Hội trường UBND xã (thôn M… Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:32 [INFO]   📊 Quét thêm 1 bài (Tổng: 16 đã quét | 0 khớp)
+2026-03-11 21:19:33 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:33 [INFO] 📜 Scroll lần 18/100
+2026-03-11 21:19:33 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:19:33 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:19:33 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:33 [INFO] 📜 Scroll lần 19/100
+2026-03-11 21:19:33 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:19:33 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:19:34 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:34 [INFO] 📜 Scroll lần 20/100
+2026-03-11 21:19:34 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:19:34 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:19:34 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ ĐỒNG CHÍ PHẠM VĂN ĐỒNG - NGƯỜI CON ƯU TÚ CỦA QUÊ HƯƠNG QUẢNG NGÃI 
+Đồng chí Phạm Văn Đồng là nhà lãnh đạo xuất sắc của Đảng, Nhà nước và cách mạng Việt Nam, người học trò xuất sắc và gần gũi của Chủ tịch Hồ Chí Minh, người con ưu tú của quê hương Quảng Ngãi.
+ Từ người thanh niên yêu nước đến người chiến sĩ cộng sản kiên trung, người học trò xuất sắc, cộng sự gần gũi của Chủ tịch Hồ Chí Minh
+Nh… Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:34 [INFO]   📊 Quét thêm 1 bài (Tổng: 17 đã quét | 0 khớp)
+2026-03-11 21:19:35 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:35 [INFO] 📜 Scroll lần 21/100
+2026-03-11 21:19:35 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 21:19:35 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 21:19:35 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+https://baoquangngai.vn/de-xuat-nhieu-giai-phap-phat...
+--------------------------------------------------
+2026-03-11 21:19:35 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Sáng 1/3/2026, Thủ tướng Phạm Minh Chính dự Lễ kỷ niệm 120 năm Ngày sinh Thủ tướng Phạm Văn Đồng (1/3/1906 - 2026), tại Khu lưu niệm Thủ tướng Phạm Văn Đồng ở xã Mộ Đức, tỉnh Quảng Ngãi.
+#TTXVN #kyniem120nam #PhạmVănĐồng #VietNam #QuangNgai #NLX #BXN
+--------------------------------------------------
+2026-03-11 21:19:35 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+  [Trực tiếp] Lễ Kỷ niệm 120 năm Ngày sinh Thủ tướng Phạm Văn Đồng (01/3/1906-01/3/2026)
+--------------------------------------------------
+2026-03-11 21:19:35 [INFO]   📊 Quét thêm 3 bài (Tổng: 20 đã quét | 0 khớp)
+2026-03-11 21:19:35 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:35 [INFO] 📜 Scroll lần 22/100
+2026-03-11 21:19:35 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 21:19:35 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 21:19:35 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Sáng 1/3/2026, Thủ tướng Phạm Minh Chính dự Lễ kỷ niệm 120 năm Ngày sinh Thủ tướng Phạm Văn Đồng (1/3/1906 - 2026), tại Khu lưu niệm Thủ tướng Phạm Văn Đồng ở xã Mộ … Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:35 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Đồng chí Phạm Văn Đồng: Nhà chính trị, ngoại giao, nhà văn hóa lớn của Đảng và dân tộc
+94 tuổi đời, 75 năm hoạt động cách mạng liên tục, 41 năm là Ủy viên Trung ương Đảng, 35 năm là Ủy viên Bộ Chính trị, 32 năm là Thủ tướng Chính phủ, 10 năm là Cố vấn Ban Chấp hành Trung ương Đảng, đại biểu Quốc hội từ khóa I đến khóa VII (1946-1987), đồng chí Phạm Văn Đồng đã có những cống hiến to lớn cho sự nghiệp cách mạng của Đảng và dân tộc.
+Đồng chí là nhà lãnh đạo có uy tín lớn, nhà … Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:35 [INFO]   📊 Quét thêm 2 bài (Tổng: 22 đã quét | 0 khớp)
+2026-03-11 21:19:36 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:36 [INFO] 📜 Scroll lần 23/100
+2026-03-11 21:19:36 [DEBUG]     [Trace] HTML quét được 10 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 10.
+2026-03-11 21:19:36 [DEBUG]   [Debug] Tìm thấy 10 bài viết trên màn hình.
+2026-03-11 21:19:36 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+  ĐẢNG BỘ, CHÍNH QUYỀN VÀ NHÂN DÂN TỈNH QUẢNG NGÃI HỌC TẬP, LÀM THEO TẤM GƯƠNG ĐẠO ĐỨC CÁCH MẠNG CỦA ĐỒNG CHÍ PHẠM VĂN ĐỒNG
+Đồng chí Phạm Văn Đồng (1-3-1906 - 29-4-2000) là người học trò xuất sắc của Chủ tịch Hồ Chí Minh, người con ưu tú của quê hương Quảng Ngãi. Trong quá trình hoạt động cách mạng hơn 70 năm của mình, đồng chí đã để lại dấu ấn sâu đậm không chỉ trên lĩnh vực chính trị, ngoại giao, văn hóa, mà còn ở phương diện đạo… Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:36 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Nghị quyết số 79 của Bộ Chính trị: Bệ phóng thể chế cho kinh tế nhà nước
+Nghị quyết số 79-NQ/TW của Bộ Chính trị về phát triển kinh tế nhà nước đã mở ra không gian và tạo động lực mới để thúc đẩy khu vực kinh tế nhà nước thật sự trở thành nền tảng vững chắc, bảo đảm tự chủ chiến lược, tự cường và sức cạnh tranh toàn diện của nền kinh tế.
+Là thành phần đặc biệt quan trọng của nền kinh tế thị trường định hướng xã hội chủ nghĩa, việc phát triển khu vực kinh tế nhà nước thật… Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:36 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ ĐĂK TỜ KAN TỔ CHỨC HỘI NGHỊ TIẾP XÚC CỬ TRI VỚI NGƯỜI ỨNG CỬ ĐẠI BIỂU QUỐC HỘI KHÓA XVI VÀ ĐẠI BIỂU HĐND TỈNH NHIỆM KỲ 2026–2031Thực hiện Kế hoạch số 33/KH-MTTQ-BTT ngày 13/02/2026 và các Thông báo của Ban Thường trực Ủy ban MTTQ Việt Nam tỉnh về việc tổ chức hội nghị tiếp xúc giữa cử tri với người ứng cử đại biểu Quốc hội khóa XVI và người ứng cử đại biểu Hội đồng nhân dân tỉnh nhiệm kỳ 2026–2031, Ban Thường trực Ủy ban MTTQ Vi… Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:36 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Phạm Văn Đồng - Nhà lãnh đạo có uy tín lớn của Đảng và Nhân dânPhạm Văn Đồng, bí danh là Tô, sinh ngày 1/3/1906, tại xã Đức Tân, huyện Mộ Đức, tỉnh Quảng Ngãi (nay là xã Mộ Đức, tỉnh Quảng Ngãi). Ông là một trong những học trò xuất sắc nhất của Chủ tịch Hồ Chí Minh; người cộng sản kiên cường, mẫu mực; nhà lãnh đạo có uy tín lớn của Đảng, Nhà nước và Nhân dân ta. Vào những năm đầu thế kỷ XX, khi còn là một thanh niên, đồng chí Phạm Văn Đồng đã sớm giác ngộ cách mạng, đã… Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:36 [INFO]   📊 Quét thêm 4 bài (Tổng: 26 đã quét | 0 khớp)
+2026-03-11 21:19:37 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:19:37 [INFO] 📜 Scroll lần 24/100
+2026-03-11 21:19:37 [DEBUG]     [Trace] HTML quét được 8 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 8.
+2026-03-11 21:19:37 [DEBUG]   [Debug] Tìm thấy 8 bài viết trên màn hình.
+2026-03-11 21:19:37 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Uỷ ban nhân dân xã Đăk Tờ Kan triển khai Niêm yết tiểu sử tóm tắt những người ứng cử Đại biểu Quốc hội Khoá XVI và Đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2026-2031 đồng loạt tại các khu vực bỏ phiếu trên địa bàn xã.
+--------------------------------------------------
+2026-03-11 21:19:37 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP CỦA NHÀ VĂN HÓA LỚN PHẠM VĂN ĐỒNG
+Đồng chí Phạm Văn Đồng là nhà lãnh đạo tài ba, đức độ, nhà văn hóa xuất sắc, mẫu mực của Đảng, Nhà nước và Nhân dân ta. Rất nhiều năm, ông giữ các cương vị Ủy viên Trung ương Đảng, Phó Thủ tướng Chính phủ kiêm Bộ trưởng Ngoại giao, Trưởng ban Đối ngoại Trung ương; 32 năm là Ủy viên Bộ Chính trị, Thủ tướng Chính phủ.
+Dù ở cương vị nào, trong hoàn cảnh nào, ông đều hết lòng, tận sức vì nước vì dân, chí … Xem thêm
+--------------------------------------------------
+2026-03-11 21:19:37 [INFO] 
+  🎯 TÌM THẤY BÀI MỚI! (Bài #28) | Ngố Rừng
+2026-03-11 21:19:37 [INFO]      🔗 Link: https://www.facebook.com/photo/?fbid=2163595317715633&set=pcb.1172912414742375&__cft__[0]=AZYRN10re1MDBIViPtfUAIy7U_m5hzDddznueqBCoXEyJGiJ5f3lEa5m_-l2C8M6rB4XxHCI9nv8VxnCy4032f_LcN5gqxK3AMDYJGKashsxSyiTY1LaDI3UwrABhGPGy4Pu3VuO1vFnJIZqvF3XXzXUww2uHq20_7weFXOftBPL7C1zdZGHT8dhwTym64o0NSrN6YFH8zufh9UrNAZmKj1h&__tn__=*b0H-R
+2026-03-11 21:19:37 [INFO]      📝 " CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP CỦA NHÀ VĂN HÓA LỚN PHẠM VĂN ĐỒNG Đồng chí Phạm Văn Đồng là nh..."
+2026-03-11 21:19:37 [INFO]      👍 Reactions: 2 | 💬 Comments: 0 | 🔄 Shares: 0
+2026-03-11 21:19:37 [INFO] 
+  🛑 Đã tìm thấy bài post trùng khớp! Dừng lướt và lưu vào file output...
+2026-03-11 21:19:37 [WARNING]   ⚠️ Lỗi khi tương tác thẻ thời gian: Locator.scroll_into_view_if_needed: Element is not attached to the DOM
+Call log:
+  - attempting scroll into view action
+    - waiting for element to be stable
+
+2026-03-11 21:19:37 [INFO]   🔄 Đang gọi API convert link sang dạng ID...
+2026-03-11 21:19:38 [INFO]   ✅ Đã convert link thành công: https://www.facebook.com/1172912404742376
+2026-03-11 21:19:38 [INFO] 
+============================================================
+2026-03-11 21:19:38 [INFO] 📊 KẾT QUẢ: 1 bài chứa "CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP"
+2026-03-11 21:19:38 [INFO] ============================================================
+2026-03-11 21:19:38 [INFO] 
+────────────────────────────────────────
+2026-03-11 21:19:38 [INFO] Bài #1
+2026-03-11 21:19:38 [INFO]   👤 Tác giả:   Ngố Rừng
+2026-03-11 21:19:38 [INFO]   📝 Nội dung:  CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP CỦA NHÀ VĂN HÓA LỚN PHẠM VĂN ĐỒNG Đồng chí Phạm Văn Đồng là nhà lãnh đạo tài ba, đức độ, nhà văn hóa xuất sắc, mẫ...
+2026-03-11 21:19:38 [INFO]   👍 Reactions: 2
+2026-03-11 21:19:38 [INFO]   💬 Comments:  0
+2026-03-11 21:19:38 [INFO]   🔄 Shares:    0
+2026-03-11 21:19:38 [INFO]   🔗 Link:      https://www.facebook.com/1172912404742376
+2026-03-11 21:19:38 [INFO] 
+💾 Đã lưu vào: ./output/fb_CỐT_CÁCH_THANH_TAO__TRÍ_TUỆ_MẪ_20260311_211938.json
+2026-03-11 21:19:47 [INFO] ✅ Hoàn tất!
+2026-03-11 21:28:06 [INFO] ℹ️ Tiện ích LLM Check: tắt (Dùng keyword match cơ bản)
+2026-03-11 21:28:06 [INFO] ============================================================
+2026-03-11 21:28:06 [INFO] 🔍 CRAWL FACEBOOK PAGE - TÌM POST THEO TỪ KHÓA v2
+2026-03-11 21:28:06 [INFO]    🛡️  Stealth Mode | 📖 Click Xem thêm
+2026-03-11 21:28:06 [INFO] ============================================================
+2026-03-11 21:28:06 [INFO] 
+============================================================
+2026-03-11 21:28:06 [INFO]   📌 Page: https://www.facebook.com/groups/1006806534686298
+2026-03-11 21:28:06 [INFO]   📌 Từ khóa: "CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP"
+2026-03-11 21:28:06 [INFO]   📌 Scroll: 100 lần
+2026-03-11 21:28:06 [INFO]   📌 Max: 50 bài
+2026-03-11 21:28:06 [INFO] ============================================================
+2026-03-11 21:28:06 [INFO] 
+🌐 Đang mở trình duyệt (stealth)...
+2026-03-11 21:28:07 [INFO]   🔗 Đang truy cập: https://www.facebook.com/groups/1006806534686298
+2026-03-11 21:28:13 [INFO]   🔍 Đang scale trang web về 60% để nhìn được nhiều bài hơn...
+2026-03-11 21:28:14 [INFO]   ✅ Đã đăng nhập!
+2026-03-11 21:28:14 [INFO] 
+============================================================
+2026-03-11 21:28:14 [INFO] 📡 BẮT ĐẦU CRAWL - Từ khóa: "CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP"
+2026-03-11 21:28:14 [INFO] ============================================================
+2026-03-11 21:28:14 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:14 [INFO] 📜 Scroll lần 1/100
+2026-03-11 21:28:14 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:28:14 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:28:14 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ CÔNG AN XÃ ĐĂK TỜ KAN TRIỂN KHAI CÔNG TÁC BẢO ĐẢM ANTT BẦU CỬ ĐẠI BIỂU QUỐC HỘI KHÓA XVI VÀ ĐẠI BIỂU HĐND CÁC CẤP NHIỆM KỲ 2026 - 2031 
+ … Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:14 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Ý Đảng, lòng dân trong kỷ nguyên vươn mình
+ Đảng ta là Đảng lãnh đạo, tất cả cán bộ từ trung ương xuống địa phương, bất kỳ cấp nào và ngành nào đều phải là người đầy tớ trung thành của nhân dân. Do vậy, phát huy “ý Đảng, lòng dân”, là cội nguồn sức mạnh, niềm tin chiến lược, là điều kiện tiên quyết để phát triển đất nước trong kỷ nguyên mới.
+Chủ tịch Hồ Chí Minh nhấn mạnh: “Dễ trăm lần không dân cũng chịu, khó vạn lần dân liệu cũ… Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:14 [INFO]   📊 Quét thêm 2 bài (Tổng: 2 đã quét | 0 khớp)
+2026-03-11 21:28:15 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:15 [INFO] 📜 Scroll lần 2/100
+2026-03-11 21:28:15 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:28:15 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:28:15 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Ngăn chặn các thủ đoạn chống phá ngày bầu cử
+Bầu cử đại biểu Quốc hội khóa XVI và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2026-2031 là sự kiện chính trị trọng đại của đất nước, thể hiện quyền làm chủ của Nhân dân, khẳng định bản chất Nhà nước pháp quyền xã hội chủ nghĩa của Nhân dân, do Nhân dân và vì Nhân dân.
+Trong bối cảnh toàn Đảng, toàn dân, toàn quân đang tích cực chuẩn bị cho ngày hội lớn, các thế lực thù địch, phần tử phản động và cơ hội chính trị gia tăng hoạt … Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:15 [INFO]   📊 Quét thêm 1 bài (Tổng: 3 đã quét | 0 khớp)
+2026-03-11 21:28:15 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:15 [INFO] 📜 Scroll lần 3/100
+2026-03-11 21:28:15 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 21:28:15 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 21:28:15 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ CÔNG AN XÃ ĐĂK TỜ KAN THAM GIA LỄ GIAO NHẬN CHIẾN SĨ THỰC HIỆN NGHĨA VỤ CÔNG AN NHÂN DÂN NĂM 2026 
+Sán… Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:15 [INFO]   📊 Quét thêm 1 bài (Tổng: 4 đã quét | 0 khớp)
+2026-03-11 21:28:16 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:16 [INFO] 📜 Scroll lần 4/100
+2026-03-11 21:28:16 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 21:28:16 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 21:28:16 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Quy trình bầu cử ngày 15.3.2026… Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:16 [INFO]   📊 Quét thêm 1 bài (Tổng: 5 đã quét | 0 khớp)
+2026-03-11 21:28:17 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:17 [INFO] 📜 Scroll lần 5/100
+2026-03-11 21:28:17 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:28:17 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:28:18 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:18 [INFO] 📜 Scroll lần 6/100
+2026-03-11 21:28:18 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 21:28:18 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 21:28:18 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Báo và Phát thanh, Truyền hình Quảng Ngãi trân trọng giới thiệu chương trình hành động của ứng cử viên đại biểu HĐND tỉnh Quảng Ngãi khoá XIV, nhiệm kỳ 2026 - … Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:18 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ [Infographic]. Chương trình hành động của những người ứng cử đại biểu HĐND tỉnh Quảng Ngãi khoá XIV, nhiệm kỳ 2026 - 2031 tại Đơn vị bầu cử số 18
+h… Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:18 [INFO]   📊 Quét thêm 2 bài (Tổng: 7 đã quét | 0 khớp)
+2026-03-11 21:28:18 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:18 [INFO] 📜 Scroll lần 7/100
+2026-03-11 21:28:18 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 21:28:18 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 21:28:18 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ 15/3/2026 - Ngày hội non sông và kỳ vọng của cử tri
+Ngày 15/3/2026, cử tri cả nước sẽ tham gia bầu cử đại biểu Quốc hội khóa XVI và đại biểu Hội đồng nhân dân (HĐND) các cấp nhiệm kỳ 2026-2031. Đây là đợt sinh hoạt chính trị đặc biệt quan trọng, thể hiện quyền làm chủ của nhân dân thông qua lá phiếu lựa chọn những đại biểu đại diện cho ý chí, nguyện vọng của dân tộc trong giai đoạn phát triển mới.
+Tại Hội nghị toàn quốc triển khai công tác bầu cử ngày 15/11/2025, Tổng Bí… Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:18 [INFO]   📊 Quét thêm 1 bài (Tổng: 8 đã quét | 0 khớp)
+2026-03-11 21:28:19 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:19 [INFO] 📜 Scroll lần 8/100
+2026-03-11 21:28:19 [DEBUG]     [Trace] HTML quét được 6 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 6.
+2026-03-11 21:28:19 [DEBUG]   [Debug] Tìm thấy 6 bài viết trên màn hình.
+2026-03-11 21:28:19 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Từ lá phiếu lịch sử năm 1946 đến khát vọng hùng cường
+Ngày 6/1/1946, lần đầu tiên Nhân dân Việt Nam trực tiếp bỏ phiếu bầu ra Quốc hội của mình. Lá phiếu của ngày Tổng tuyển cử đầu tiên ấy không chỉ bầu ra Quốc hội khóa I, mà còn xác lập nền tảng chính danh cho Nhà nước Việt Nam mới, trong đó Quốc hội giữ vai trò trung tâm trong việc thể chế hóa ý chí và nguyện vọng của nhân dân, biến hành động thành những giá trị phát triển bền vững cho đất nước và vì hạnh phúc ấm no của… Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:19 [INFO]   📊 Quét thêm 1 bài (Tổng: 9 đã quét | 0 khớp)
+2026-03-11 21:28:20 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:20 [INFO] 📜 Scroll lần 9/100
+2026-03-11 21:28:20 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 21:28:20 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 21:28:21 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:21 [INFO] 📜 Scroll lần 10/100
+2026-03-11 21:28:21 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:28:21 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:28:24 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:24 [INFO] 📜 Scroll lần 11/100
+2026-03-11 21:28:24 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:28:24 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:28:24 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ ĐOÀN XÃ ĐĂK TỜ KAN TỔ CHỨC LỄ RA QUÂN THÁNG THANH NIÊN NĂM 2026 
+Sáng ngày 04/3/2026, tại Nhà Rông thôn La Giông, BCH Đoàn xã Đăk Tờ Kan đã tổ chức Lễ khởi động Thán… Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:24 [INFO]   📊 Quét thêm 1 bài (Tổng: 10 đã quét | 0 khớp)
+2026-03-11 21:28:24 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:24 [INFO] 📜 Scroll lần 12/100
+2026-03-11 21:28:24 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:28:24 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:28:24 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+BAN CHẤP HÀNH ĐOÀN THANH NIÊN CỘNG SẢN HỒ CHÍ MINH XÃ ĐĂK TỜ KAN TRAO HUY HIỆU ĐOÀN - GỬI NIỀM TIN VÀ KHÁT VỌNG TUỔI TRẺ
+… Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:24 [INFO]   📊 Quét thêm 1 bài (Tổng: 11 đã quét | 0 khớp)
+2026-03-11 21:28:27 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:27 [INFO] 📜 Scroll lần 13/100
+2026-03-11 21:28:27 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:28:27 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:28:27 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+NHỮNG NGUYÊN TẮC BẦU CỬ ĐẠI BIỂU QUỐC HỘI, ĐẠI BIỂU HĐND … Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:27 [INFO]   📊 Quét thêm 1 bài (Tổng: 12 đã quét | 0 khớp)
+2026-03-11 21:28:27 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:27 [INFO] 📜 Scroll lần 14/100
+2026-03-11 21:28:27 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:28:27 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:28:27 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+GIÁM SÁT CÔNG TÁC CHUẨN BỊ BẦU CỬ TẠI XÃ ĐĂK TỜ KANSáng ngày 03/03/2025 Ủy viên Ban Thường vụ Tỉnh uỷ, Phó Chủ tịch HĐND tỉnh NGUYỄN THẾ HẢI, Ủy viên Ủy Ban bầu cử tỉnh, Trưởng đoàn công tác số 03 đã làm việc tại xã Đăk Tờ Kan để giám sát công tác chuẩn bị, tổ chức và thực hiện cuộc bầu cử đại biểu Quốc hội khoá XVI và bầu cử đại biểu HĐND các cấp nhiệm kỳ 2026-2031. Cùng đi có lãnh đạo Sở Nội vụ.Tại buổi làm việc, Ủy viên Ban Thường vụ Tỉnh uỷ, Phó Chủ tịch HĐND t… Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:27 [INFO]   📊 Quét thêm 1 bài (Tổng: 13 đã quét | 0 khớp)
+2026-03-11 21:28:28 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:28 [INFO] 📜 Scroll lần 15/100
+2026-03-11 21:28:28 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:28:28 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:28:28 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Bầu cử là quyền và nghĩa vụ của công dân
+Quyền bầu cử là quyền cơ bản của công dân theo quy định của pháp luật thực hiện quyền lựa chọn người đại biểu của mình vào cơ quan quyền lực nhà nước. Thông qua bầu cử, công dân trực tiếp bỏ phiếu bầu người đại diện cho ý chí, nguyện vọng và quyền làm chủ của mình, thay mặt mình thực hiện quyền lực nhà nước, góp phần thiết lập bộ máy nhà nước để tiến hành các hoạt động quản lý xã hội. Vì vậy, thực hiện bầu cử là trách nhiệm của côn… Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:28 [INFO]   📊 Quét thêm 1 bài (Tổng: 14 đã quét | 0 khớp)
+2026-03-11 21:28:29 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:29 [INFO] 📜 Scroll lần 16/100
+2026-03-11 21:28:29 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:28:29 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:28:29 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Uỷ ban Mặt trận Tổ Quốc Việt Nam xã Đăk Tờ Kan tổ chức Hội nghị Tiếp xúc cửa tri với người ứng cử Đại biểu Hội đồng nhân dân xã nhiệm kỳ 2026-203 tại Tổ bầu cử số 10, đơn vị bầu cử số 6 ( Thôn Măng Lỡ - Ngọc Năng 2).
+--------------------------------------------------
+2026-03-11 21:28:29 [INFO]   📊 Quét thêm 1 bài (Tổng: 15 đã quét | 0 khớp)
+2026-03-11 21:28:29 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:29 [INFO] 📜 Scroll lần 17/100
+2026-03-11 21:28:29 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:28:29 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:28:30 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:30 [INFO] 📜 Scroll lần 18/100
+2026-03-11 21:28:30 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:28:30 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:28:30 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+GIÁM SÁT CÔNG TÁC CHUẨN BỊ BẦU CỬ TẠI XÃ ĐĂK TỜ KAN
+Sáng ngày 03/03/2025 Ủy viên Ban Thường vụ Tỉnh uỷ, Phó Chủ tịch HĐND tỉnh NGUYỄN THẾ HẢI, Ủy viên Ủy Ban bầu cử tỉnh, Trưởng đoàn công tác số 03 đã làm việc tại xã Đăk Tờ Kan để giám sát công tác chuẩn bị, tổ chức và thực hiện cuộc bầu cử đại biểu Quốc hội khoá XVI và bầu cử đại biểu HĐND các cấp nhiệm kỳ 2026-2031. Cùng đi có lãnh đạo Sở Nội vụ.
+Tại buổi làm việc, Ủy viên Ban Thường vụ Tỉnh uỷ, Phó Chủ tịch HĐND t… Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:30 [INFO]   📊 Quét thêm 1 bài (Tổng: 16 đã quét | 0 khớp)
+2026-03-11 21:28:30 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:30 [INFO] 📜 Scroll lần 19/100
+2026-03-11 21:28:30 [DEBUG]     [Trace] HTML quét được 5 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 5.
+2026-03-11 21:28:30 [DEBUG]   [Debug] Tìm thấy 5 bài viết trên màn hình.
+2026-03-11 21:28:30 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+UBND XÃ ĐĂK TỜ KAN TỔ CHỨC GẶP MẶT, TIỄN CÔNG DÂN LÊN ĐƯỜNG NHẬP NGŨ NĂM 2026
+Thực hiện Quyết định số 416/QĐ-UBND ngày 05/02/2026 của UBND tỉnh Quảng Ngãi về việc giao chỉ tiêu gọi công dân nhập ngũ năm 2026; Quyết định số 196/QĐ-UBND ngày 07/02/2026 của Chủ tịch UBND xã Đăk Tờ Kan về việc gọi công dân nhập ngũ năm 2026; đồng thời triển khai Kế hoạch số 05/KH-HĐNVQS ngày 24/02/2026 của Hội đồng Nghĩa vụ quân sự xã, chiều ngày 02/3/2026, tại Hội trường UBND xã (thôn M… Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:30 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ ĐỒNG CHÍ PHẠM VĂN ĐỒNG - NGƯỜI CON ƯU TÚ CỦA QUÊ HƯƠNG QUẢNG NGÃI Đồng chí Phạm Văn Đồng là nhà lãnh đạo xuất sắc của Đảng, Nhà nước và cách mạng Việt Nam, người học trò xuất sắc và gần gũi của Chủ tịch Hồ Chí Minh, người con ưu tú của quê hương Quảng Ngãi. Từ người thanh niên yêu nước đến người chiến sĩ cộng sản kiên trung, người học trò xuất sắc, cộng sự gần gũi của Chủ tịch Hồ Chí MinhNh… Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:30 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+https://baoquangngai.vn/de-xuat-nhieu-giai-phap-phat...
+--------------------------------------------------
+2026-03-11 21:28:30 [INFO]   📊 Quét thêm 3 bài (Tổng: 19 đã quét | 0 khớp)
+2026-03-11 21:28:31 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:31 [INFO] 📜 Scroll lần 20/100
+2026-03-11 21:28:31 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:28:31 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:28:32 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:32 [INFO] 📜 Scroll lần 21/100
+2026-03-11 21:28:32 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:28:32 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:28:32 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:32 [INFO] 📜 Scroll lần 22/100
+2026-03-11 21:28:32 [DEBUG]     [Trace] HTML quét được 2 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 2.
+2026-03-11 21:28:32 [DEBUG]   [Debug] Tìm thấy 2 bài viết trên màn hình.
+2026-03-11 21:28:32 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ ĐỒNG CHÍ PHẠM VĂN ĐỒNG - NGƯỜI CON ƯU TÚ CỦA QUÊ HƯƠNG QUẢNG NGÃI 
+Đồng chí Phạm Văn Đồng là nhà lãnh đạo xuất sắc của Đảng, Nhà nước và cách mạng Việt Nam, người học trò xuất sắc và gần gũi của Chủ tịch Hồ Chí Minh, người con ưu tú của quê hương Quảng Ngãi.
+ Từ người thanh niên yêu nước đến người chiến sĩ cộng sản kiên trung, người học trò xuất sắc, cộng sự gần gũi của Chủ tịch Hồ Chí Minh
+Nh… Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:32 [INFO]   📊 Quét thêm 1 bài (Tổng: 20 đã quét | 0 khớp)
+2026-03-11 21:28:33 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:33 [INFO] 📜 Scroll lần 23/100
+2026-03-11 21:28:33 [DEBUG]     [Trace] HTML quét được 3 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 3.
+2026-03-11 21:28:33 [DEBUG]   [Debug] Tìm thấy 3 bài viết trên màn hình.
+2026-03-11 21:28:33 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Sáng 1/3/2026, Thủ tướng Phạm Minh Chính dự Lễ kỷ niệm 120 năm Ngày sinh Thủ tướng Phạm Văn Đồng (1/3/1906 - 2026), tại Khu lưu niệm Thủ tướng Phạm Văn Đồng ở xã Mộ Đức, tỉnh Quảng Ngãi.
+#TTXVN #kyniem120nam #PhạmVănĐồng #VietNam #QuangNgai #NLX #BXN
+--------------------------------------------------
+2026-03-11 21:28:33 [INFO]   📊 Quét thêm 1 bài (Tổng: 21 đã quét | 0 khớp)
+2026-03-11 21:28:33 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:33 [INFO] 📜 Scroll lần 24/100
+2026-03-11 21:28:33 [DEBUG]     [Trace] HTML quét được 4 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 4.
+2026-03-11 21:28:33 [DEBUG]   [Debug] Tìm thấy 4 bài viết trên màn hình.
+2026-03-11 21:28:33 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Sáng 1/3/2026, Thủ tướng Phạm Minh Chính dự Lễ kỷ niệm 120 năm Ngày sinh Thủ tướng Phạm Văn Đồng (1/3/1906 - 2026), tại Khu lưu niệm Thủ tướng Phạm Văn Đồng ở xã Mộ … Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:33 [INFO]   📊 Quét thêm 1 bài (Tổng: 22 đã quét | 0 khớp)
+2026-03-11 21:28:34 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:34 [INFO] 📜 Scroll lần 25/100
+2026-03-11 21:28:34 [DEBUG]     [Trace] HTML quét được 6 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 6.
+2026-03-11 21:28:34 [DEBUG]   [Debug] Tìm thấy 6 bài viết trên màn hình.
+2026-03-11 21:28:34 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Đồng chí Phạm Văn Đồng: Nhà chính trị, ngoại giao, nhà văn hóa lớn của Đảng và dân tộc
+94 tuổi đời, 75 năm hoạt động cách mạng liên tục, 41 năm là Ủy viên Trung ương Đảng, 35 năm là Ủy viên Bộ Chính trị, 32 năm là Thủ tướng Chính phủ, 10 năm là Cố vấn Ban Chấp hành Trung ương Đảng, đại biểu Quốc hội từ khóa I đến khóa VII (1946-1987), đồng chí Phạm Văn Đồng đã có những cống hiến to lớn cho sự nghiệp cách mạng của Đảng và dân tộc.
+Đồng chí là nhà lãnh đạo có uy tín lớn, nhà … Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:34 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+  [Trực tiếp] Lễ Kỷ niệm 120 năm Ngày sinh Thủ tướng Phạm Văn Đồng (01/3/1906-01/3/2026)
+--------------------------------------------------
+2026-03-11 21:28:34 [INFO]   📊 Quét thêm 2 bài (Tổng: 24 đã quét | 0 khớp)
+2026-03-11 21:28:35 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:35 [INFO] 📜 Scroll lần 26/100
+2026-03-11 21:28:35 [DEBUG]     [Trace] HTML quét được 8 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 8.
+2026-03-11 21:28:35 [DEBUG]   [Debug] Tìm thấy 8 bài viết trên màn hình.
+2026-03-11 21:28:35 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+  ĐẢNG BỘ, CHÍNH QUYỀN VÀ NHÂN DÂN TỈNH QUẢNG NGÃI HỌC TẬP, LÀM THEO TẤM GƯƠNG ĐẠO ĐỨC CÁCH MẠNG CỦA ĐỒNG CHÍ PHẠM VĂN ĐỒNG
+Đồng chí Phạm Văn Đồng (1-3-1906 - 29-4-2000) là người học trò xuất sắc của Chủ tịch Hồ Chí Minh, người con ưu tú của quê hương Quảng Ngãi. Trong quá trình hoạt động cách mạng hơn 70 năm của mình, đồng chí đã để lại dấu ấn sâu đậm không chỉ trên lĩnh vực chính trị, ngoại giao, văn hóa, mà còn ở phương diện đạo… Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:35 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Nghị quyết số 79 của Bộ Chính trị: Bệ phóng thể chế cho kinh tế nhà nước
+Nghị quyết số 79-NQ/TW của Bộ Chính trị về phát triển kinh tế nhà nước đã mở ra không gian và tạo động lực mới để thúc đẩy khu vực kinh tế nhà nước thật sự trở thành nền tảng vững chắc, bảo đảm tự chủ chiến lược, tự cường và sức cạnh tranh toàn diện của nền kinh tế.
+Là thành phần đặc biệt quan trọng của nền kinh tế thị trường định hướng xã hội chủ nghĩa, việc phát triển khu vực kinh tế nhà nước thật… Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:35 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+Uỷ ban nhân dân xã Đăk Tờ Kan triển khai Niêm yết tiểu sử tóm tắt những người ứng cử Đại biểu Quốc hội Khoá XVI và Đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2026-2031 đồng loạt tại các khu vực bỏ phiếu trên địa bàn xã.
+--------------------------------------------------
+2026-03-11 21:28:35 [INFO]   📊 Quét thêm 3 bài (Tổng: 27 đã quét | 0 khớp)
+2026-03-11 21:28:36 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:36 [INFO] 📜 Scroll lần 27/100
+2026-03-11 21:28:36 [DEBUG]     [Trace] HTML quét được 8 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 8.
+2026-03-11 21:28:36 [DEBUG]   [Debug] Tìm thấy 8 bài viết trên màn hình.
+2026-03-11 21:28:36 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+BAN THƯỜNG TRỰC ỦY BAN MTTQ VIỆT NAM XÃ ĐĂK TỜ KAN TỔ CHỨC HỘI NGHỊ TIẾP XÚC CỬ TRI VỚI NGƯỜI ỨNG CỬ ĐẠI BIỂU QUỐC HỘI KHÓA XVI VÀ ĐẠI BIỂU HĐND TỈNH NHIỆM KỲ 2026–2031
+Thực hiện Kế hoạch số 33/KH-MTTQ-BTT ngày 13/02/2026 và các Thông báo của Ban Thường trực Ủy ban MTTQ Việt Nam tỉnh về việc tổ chức hội nghị tiếp xúc giữa cử tri với người ứng cử đại biểu Quốc hội khóa XVI và người ứng cử đại biểu Hội đồng nhân dân tỉnh nhiệm kỳ 2026–2031, Ban Thường trực Ủy ban MTTQ Vi… Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:36 [INFO]   📊 Quét thêm 1 bài (Tổng: 28 đã quét | 0 khớp)
+2026-03-11 21:28:36 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:36 [INFO] 📜 Scroll lần 28/100
+2026-03-11 21:28:36 [DEBUG]     [Trace] HTML quét được 8 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 8.
+2026-03-11 21:28:36 [DEBUG]   [Debug] Tìm thấy 8 bài viết trên màn hình.
+2026-03-11 21:28:36 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ Phạm Văn Đồng - Nhà lãnh đạo có uy tín lớn của Đảng và Nhân dân
+Phạm Văn Đồng, bí danh là Tô, sinh ngày 1/3/1906, tại xã Đức Tân, huyện Mộ Đức, tỉnh Quảng Ngãi (nay là xã Mộ Đức, tỉnh Quảng Ngãi). Ông là một trong những học trò xuất sắc nhất của Chủ tịch Hồ Chí Minh; người cộng sản kiên cường, mẫu mực; nhà lãnh đạo có uy tín lớn của Đảng, Nhà nước và Nhân dân ta. 
+Vào những năm đầu thế kỷ XX, khi còn là một thanh niên, đồng chí Phạm Văn Đồng đã sớm giác ngộ cách mạng, đã… Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:36 [INFO]   📊 Quét thêm 1 bài (Tổng: 29 đã quét | 0 khớp)
+2026-03-11 21:28:37 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:37 [INFO] 📜 Scroll lần 29/100
+2026-03-11 21:28:37 [DEBUG]     [Trace] HTML quét được 7 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 7.
+2026-03-11 21:28:37 [DEBUG]   [Debug] Tìm thấy 7 bài viết trên màn hình.
+2026-03-11 21:28:38 [INFO] 
+──────────────────────────────────────────────────
+2026-03-11 21:28:38 [INFO] 📜 Scroll lần 30/100
+2026-03-11 21:28:38 [DEBUG]     [Trace] HTML quét được 6 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 6.
+2026-03-11 21:28:38 [DEBUG]   [Debug] Tìm thấy 6 bài viết trên màn hình.
+2026-03-11 21:28:38 [INFO] 
+  🔍 Đang check bài viết:
+--------------------------------------------------
+ CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP CỦA NHÀ VĂN HÓA LỚN PHẠM VĂN ĐỒNG
+Đồng chí Phạm Văn Đồng là nhà lãnh đạo tài ba, đức độ, nhà văn hóa xuất sắc, mẫu mực của Đảng, Nhà nước và Nhân dân ta. Rất nhiều năm, ông giữ các cương vị Ủy viên Trung ương Đảng, Phó Thủ tướng Chính phủ kiêm Bộ trưởng Ngoại giao, Trưởng ban Đối ngoại Trung ương; 32 năm là Ủy viên Bộ Chính trị, Thủ tướng Chính phủ.
+Dù ở cương vị nào, trong hoàn cảnh nào, ông đều hết lòng, tận sức vì nước vì dân, chí … Xem thêm
+--------------------------------------------------
+2026-03-11 21:28:38 [INFO] 
+  🎯 TÌM THẤY BÀI MỚI! (Bài #30) | Ngố Rừng
+2026-03-11 21:28:38 [INFO]      🔗 Link: https://www.facebook.com/photo/?fbid=2163595317715633&set=pcb.1172912414742375&__cft__[0]=AZaf5jdCoINxj0Qo9sRn8lGBTtGz4M8rwBDbGg9TzxbRplraFf-2qaI1X453vR15tf8IiOXOzWnbhvRwoV97digj6LDSYnlr17zlrtoHoj0VWeeMu20ngq8NxXHvoEtSl8JyME4ZiUKtKo_COMYQPtQwpBkG55iYRUl0LRwqyVMtYKjEShLqPxK_FSksglAQ_iVpQMDapFW-uKzONAfL3Rh9&__tn__=*b0H-R
+2026-03-11 21:28:38 [INFO]      📝 " CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP CỦA NHÀ VĂN HÓA LỚN PHẠM VĂN ĐỒNG Đồng chí Phạm Văn Đồng là nh..."
+2026-03-11 21:28:38 [INFO]      👍 Reactions: 2 | 💬 Comments: 0 | 🔄 Shares: 0
+2026-03-11 21:28:38 [INFO] 
+  🛑 Đã tìm thấy bài post trùng khớp! Dừng lướt và lưu vào file output...
+2026-03-11 21:28:38 [INFO]   🔗 [Cập nhật Link] Lấy được Link chuẩn: https://www.facebook.com/groups/1006806534686298/posts/11729...
+2026-03-11 21:28:39 [INFO]   🖱️  Đã CLICK CHUỘT PHẢI vào thẻ thời gian của bài viết trên trình duyệt!
+2026-03-11 21:28:39 [INFO]   🔄 Đang gọi API convert link sang dạng ID...
+2026-03-11 21:28:39 [INFO]   ✅ Đã convert link thành công: https://www.facebook.com/1172912414742375
+2026-03-11 21:28:39 [INFO] 
+============================================================
+2026-03-11 21:28:39 [INFO] 📊 KẾT QUẢ: 1 bài chứa "CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP"
+2026-03-11 21:28:39 [INFO] ============================================================
+2026-03-11 21:28:39 [INFO] 
+────────────────────────────────────────
+2026-03-11 21:28:39 [INFO] Bài #1
+2026-03-11 21:28:39 [INFO]   👤 Tác giả:   Ngố Rừng
+2026-03-11 21:28:39 [INFO]   📝 Nội dung:  CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP CỦA NHÀ VĂN HÓA LỚN PHẠM VĂN ĐỒNG Đồng chí Phạm Văn Đồng là nhà lãnh đạo tài ba, đức độ, nhà văn hóa xuất sắc, mẫ...
+2026-03-11 21:28:39 [INFO]   👍 Reactions: 2
+2026-03-11 21:28:39 [INFO]   💬 Comments:  0
+2026-03-11 21:28:39 [INFO]   🔄 Shares:    0
+2026-03-11 21:28:39 [INFO]   🔗 Link:      https://www.facebook.com/1172912414742375
+2026-03-11 21:28:39 [INFO] 
+💾 Đã lưu vào: ./output/fb_CỐT_CÁCH_THANH_TAO__TRÍ_TUỆ_MẪ_20260311_212839.json
+2026-03-11 21:34:23 [INFO] ✅ Hoàn tất!
+2026-03-12 08:55:16 [INFO] ℹ️ Tiện ích LLM Check: tắt (Dùng keyword match cơ bản)
+2026-03-12 08:55:16 [INFO] ============================================================
+2026-03-12 08:55:16 [INFO] 🔍 CRAWL FACEBOOK SINGLE POST v1
+2026-03-12 08:55:16 [INFO] ============================================================
+2026-03-12 08:55:16 [INFO]   📌 Link: https://www.facebook.com/1172912414742375
+2026-03-12 08:55:16 [INFO] 
+🌐 Đang mở trình duyệt (stealth)...
+2026-03-12 08:55:16 [INFO]   🔗 Đang truy cập: https://www.facebook.com/1172912414742375
+2026-03-12 08:55:26 [INFO]   🔍 Đang scale trang web về 60%...
+2026-03-12 08:55:28 [INFO]   ✅ Đã đăng nhập!
+2026-03-12 08:55:28 [INFO] 
+📖 Đang click 'Xem thêm' nếu có...
+2026-03-12 08:55:28 [INFO]   📖 Đã click 5 nút 'Xem thêm'
+2026-03-12 08:55:29 [INFO] 📡 Đang lấy dữ liệu từ bài viết...
+2026-03-12 08:55:29 [DEBUG]     [Trace] HTML quét được 1 thẻ article, bỏ qua 0 thẻ comment. Trích xuất thành công: 1.
+2026-03-12 08:55:29 [INFO] 
+============================================================
+2026-03-12 08:55:29 [INFO] 📊 KẾT QUẢ TRÍCH XUẤT:
+2026-03-12 08:55:29 [INFO] ============================================================
+2026-03-12 08:55:29 [INFO]   👤 Tác giả:   Thông tin xã Đăk Tờ Kan
+ 
+ · 
+Tham gia
+2026-03-12 08:55:29 [INFO]   📝 Nội dung:
+--------------------------------------------------
+CỐT CÁCH THANH TAO, TRÍ TUỆ MẪN TIỆP CỦA NHÀ VĂN HÓA LỚN PHẠM VĂN ĐỒNG Đồng chí Phạm Văn Đồng là nhà lãnh đạo tài ba, đức độ, nhà văn hóa xuất sắc, mẫu mực của Đảng, Nhà nước và Nhân dân ta. Rất nhiều năm, ông giữ các cương vị Ủy viên Trung ương Đảng, Phó Thủ tướng Chính phủ kiêm Bộ trưởng Ngoại giao, Trưởng ban Đối ngoại Trung ương; 32 năm là Ủy viên Bộ Chính trị, Thủ tướng Chính phủ. Dù ở cương vị nào, trong hoàn cảnh nào, ông đều hết lòng, tận sức vì nước vì dân, chí công vô tư, cần kiệm liêm chính, trí tuệ và bản lĩnh, giản dị và thanh tao, hoàn thành xuất sắc mọi nhiệm vụ được Đảng và Nhân dân giao phó. Cao hơn cả, ông là người học trò xuất sắc, người bạn chiến đấu tin cậy, quý mến, thân thương của Chủ tịch Hồ Chí Minh. Có thể nói rất nhiều điều về ông, trong bài viết nhỏ này, chúng tôi xin được nói về Nhà văn hóa xuất sắc, mẫu mực Phạm Văn Đồng. Đi theo con đường cách mạng của Bác Hồ Đồng chí Phạm Văn Đồng sinh ra và sống tuổi ấu thơ trong một gia đình có truyền thống hiếu học, lễ nghĩa. Từ nhỏ, ông được dạy dỗ và tự bồi đắp kiến thức, tri thức, nền tảng văn hóa của mình bằng bề dày truyền thống văn hóa, yêu nước và cách mạng của quê hương Quảng Ngãi, của dải đất miền trung, của Tổ quốc Việt Nam và tiếp nhận cả tinh hoa văn hóa Pháp, sau này là tinh hoa văn hóa nhân loại. Chính nhờ nền tảng ban đầu rất quan trọng đó, người thanh niên yêu nước Phạm Văn Đồng sớm giác ngộ lý tưởng cao đẹp mà nhà cách mạng Nguyễn Ái Quốc và những trí thức đáng kính lúc đó đã truyền bá một cách sinh động, lôi cuốn trong “Bản yêu sách của nhân dân An Nam” (gửi tới Hội nghị Versailles ở Pháp, 1919); các bài viết trên báo Le Paria (Người cùng khổ), L’Humanité (Nhân đạo), La Vie Ouvrière (Đời sống thợ thuyền), Le Populaire (Dân chúng), Tạp chí Inprekorr (Thư tín quốc tế)… Năm 1926, Phạm Văn Đồng được người của Hội Việt Nam Cách mạng Thanh niên đưa sang Quảng Châu, Trung Quốc để dự lớp huấn luyện chính trị do lãnh tụ Nguyễn Ái Quốc tổ chức và trực tiếp giảng dạy. Đồng chí được kết nạp vào Hội Việt Nam Cách mạng Thanh niên, được gần gũi hơn với lãnh tụ Nguyễn Ái Quốc, được hun đúc khát vọng cháy bỏng từ người thầy lớn của mình: Kiên quyết, bền bỉ đấu tranh giành độc lập cho đất nước, tự do, hạnh phúc cho nhân dân. Từ đầu năm 1927, Phạm Văn Đồng từ Quảng Châu về Hà Nội, sau đó vào hoạt động ở Sài Gòn, được bầu làm Bí thư Kỳ bộ Hội Việt Nam Cách mạng Thanh niên Nam Kỳ; đầu tháng 5/1929, Phạm Văn Đồng sang Hồng Kông, tham dự Đại hội I, Hội Việt Nam Cách mạng Thanh niên và được bầu làm Ủy viên Ban Chấp hành của Hội. Tiếp đó là các hoạt động yêu nước đầy gian khổ, quả cảm ở Trung Kỳ, Nam Kỳ, bị mật thám Pháp bắt, bị kết án 10 năm tù giam, được ra tù tháng 6/1936 nhờ kết quả đấu tranh của nhân dân ta và sự ủng hộ của Mặt trận Bình dân Pháp đòi thả tù chính trị ở Đông Dương. Tháng 9/1939, Phạm Văn Đồng gặp Tổng Bí thư Nguyễn Văn Cừ, sau đó sang hoạt động ở Trung Quốc. Tháng 5/1940, Ban Chỉ huy ở ngoài nước bố trí cho hai đồng chí Phạm Văn Đồng, Võ Nguyên Giáp gặp lãnh tụ Nguyễn Ái Quốc ở Côn Minh. Cuối năm 1940, do tình hình thế giới có những biến chuyển tích cực, lãnh tụ Nguyễn Ái Quốc chỉ đạo Phạm Văn Đồng, Võ Nguyên Giáp, Phùng Chí Kiên biên soạn chương trình huấn luyện cán bộ, viết các bài giảng và tổ chức lớp đào tạo ngắn hạn cho các thanh niên từ trong nước sang. Đầu năm 1941, lãnh tụ Nguyễn Ái Quốc về nước, trực tiếp lãnh đạo cách mạng nước nhà. Trong rất nhiều công việc quan trọng và cần kíp, Người ưu tiên trước hết cho công tác tuyên truyền, vận động quần chúng; huấn luyện đội ngũ cốt cán ở các thôn, bản; cho ra tờ báo bí mật, in thủ công do Người làm chủ bút mang tên “Việt Nam độc lập” với sự trợ giúp đắc lực của Phạm Văn Đồng và một số đồng chí khác. Ngày 15/8/1945, tại Tân Trào, Đại hội Quốc dân họp, triển khai Nghị quyết của Đảng về Tổng khởi nghĩa và quyết định thành lập Ủy ban Dân tộc giải phóng Việt Nam (Chính phủ lâm thời của nước Việt Nam) do Hồ Chí Minh làm Chủ tịch; Phạm Văn Đồng là Ủy viên Ủy ban. Tại cuộc Tổng tuyển cử ngày 6/1/1946 bầu Quốc hội đầu tiên của nước Việt Nam Dân chủ Cộng hòa, Phạm Văn Đồng đắc cử Đại biểu Quốc hội và làm đại biểu Quốc hội liên tục 41 năm, cho đến năm 1987. Ngày 31/5/1946, Chủ tịch Hồ Chí Minh ký Sắc lệnh số 82/SL cử Phạm Văn Đồng làm Trưởng Đoàn đại biểu Chính phủ nước Việt Nam Dân chủ Cộng hòa đàm phán với Chính phủ Pháp tại Fontainebleau về quan hệ Việt-Pháp, trong đó hai vấn đề cốt tử: Độc lập chính trị và thống nhất đất nước Việt Nam. Chủ tịch Hồ Chí Minh cũng sang Pháp trong dịp này với tư cách là thượng khách của nước Pháp và theo dõi sát sao cuộc đàm phán. Cuộc đàm phán kéo dài đến tháng 10/1946, nhưng không thành, do Chính phủ Pháp không chịu chấp nhận một nền độc lập, thống nhất, hòa bình ở Việt Nam. Đồng chí Phạm Văn Đồng về nước tham gia kháng chiến, hoạt động tại Trung Bộ, rồi về công tác tại Trung ương. Năm 1947, đồng chí được bầu làm Ủy viên dự khuyết Ban Chấp hành Trung ương Đảng; tháng 7/1949, được cử làm Phó Thủ tướng Chính phủ. Hội nghị Genève về Đông Dương từ ngày 8/5 đến 21/7/1954, Đoàn Việt Nam Dân chủ Cộng hòa do Phạm Văn Đồng - Phó Thủ tướng Chính phủ kiêm Quyền Bộ trưởng Bộ Ngoại giao dẫn đầu tham dự Hội nghị. Tháng 9/1954, đồng chí được cử làm Bộ trưởng Bộ Ngoại giao, Trưởng ban Đối ngoại Trung ương Đảng. Liên tục từ tháng 9/1955 đến năm 1987, đồng chí Phạm Văn Đồng là Thủ tướng Chính phủ nước Việt Nam Dân chủ Cộng hòa, Thủ tướng Chính phủ nước Cộng hòa Xã hội Chủ nghĩa Việt Nam. Nhà văn hóa lớn Phạm Văn Đồng Đi theo con đường cách mạng và ánh sáng văn hóa đặc sắc Hồ Chí Minh; cùng chung lý tưởng cộng sản đầy tính nhân đạo, nhân văn với thế hệ vàng đầu tiên của cách mạng Việt Nam như Trần Phú, Lê Hồng Phong, Nguyễn Văn Cừ, Trường Chinh, Lê Duẩn, Phan Đăng Lưu, Võ Nguyên Giáp… Phạm Văn Đồng luôn hội tụ nơi mình vừa hài hòa vừa đằm sâu nhà chính trị bản lĩnh, chuyên nghiệp; nhà ngoại giao tài ba, lịch lãm; nhà văn hóa thông tuệ, uyên bác. Phạm Văn Đồng nói về văn hóa hết sức giản dị và minh triết: “Văn hóa là quá trình con người và cộng đồng con người ở từng nơi và ở mọi nơi đoàn kết và phấn đấu qua biết bao gian khổ và hy sinh để từng bước, từng phần tự khẳng định mình, từng bước, từng phần thoát khỏi thân phận bị tha hóa, dần dần trở thành con người tự do”[1]; văn hóa là quá trình “hiểu biết, khám phá và sáng tạo”. Đi theo con đường cách mạng và ánh sáng văn hóa đặc sắc Hồ Chí Minh; cùng chung lý tưởng cộng sản đầy tính nhân đạo, nhân văn với thế hệ vàng đầu tiên của cách mạng Việt Nam như Trần Phú, Lê Hồng Phong, Nguyễn Văn Cừ, Trường Chinh, Lê Duẩn, Phan Đăng Lưu, Võ Nguyên Giáp… Phạm Văn Đồng luôn hội tụ nơi mình vừa hài hòa vừa đằm sâu nhà chính trị bản lĩnh, chuyên nghiệp; nhà ngoại giao tài ba, lịch lãm; nhà văn hóa thông tuệ, uyên bác. Trong lĩnh vực đối ngoại, Phạm Văn Đồng là nhà ngoại giao tài ba, bản lĩnh, sắc sảo, luôn thể hiện lập trường chính trị, quyền lợi đất nước, các giá trị phổ quát của nhân loại theo phong cách ngoại giao Hồ Chí Minh. Trên cương vị Trưởng đoàn Việt Nam tham dự nhiều Hội nghị quốc tế quan trọng của Việt Nam, ba nước Đông Dương, của khu vực và quốc tế như Hội nghị Fontainebleau (1946), Hội nghị Genève (1954), Hội nghị các nước Á-Phi họp ở Indonesia (1955), các hội nghị cấp cao của Phong trào không liên kết; xây dựng và xử lý thỏa đáng, tinh tế mối quan hệ của Việt Nam với Trung Quốc, Liên Xô, Lào, Campuchia, Cuba, các nước xã hội chủ nghĩa lúc đó và các nước lớn khác như Mỹ, Pháp, Ấn Độ, Nhật Bản… Phạm Văn Đồng đặc biệt coi trọng ngoại giao nhân dân sát cánh cùng đối ngoại Đảng và ngoại giao Nhà nước; kế thừa và phát triển văn hóa dân tộc trong chính trị, kinh tế, xã hội, quốc phòng, an ninh và đối ngoại. Bằng nền tảng văn hóa dân tộc, bằng tư tưởng ngoại giao Hồ Chí Minh, lấy nhân nghĩa, chính nghĩa, hòa hiếu, nhân văn làm căn cốt, Phạm Văn Đồng đã góp phần mở mặt trận ngoại giao của Việt Nam trong lòng nước Pháp, nước Mỹ và nhiều nước phương Tây khác. Phạm Văn Đồng rất tâm đắc với câu nói của Jean Jaurès, lãnh tụ xã hội chủ nghĩa Pháp nổi tiếng: “Một ít chủ nghĩa yêu nước thì đưa ta xa rời chủ nghĩa quốc tế, nhưng rất nhiều chủ nghĩa yêu nước thì đưa ta vào trung tâm của chủ nghĩa quốc tế”[2]. Về khái niệm “Đổi mới” và “công cuộc Đổi mới” do Đảng ta khởi xướng và lãnh đạo từ Đại hội VI (1986), Phạm Văn Đồng cho rằng “Đổi mới” là một cuộc cách mạng; là xây dựng một nền kinh tế mới, một nền văn hóa mới, làm cho đời sống của nhân dân ngày càng ấm no, tự do, dân chủ, hạnh phúc, hướng tới mục tiêu xây dựng thành công chủ nghĩa xã hội. Trong cuốn sách “Văn hóa và đổi mới”[3] Phạm Văn Đồng nhấn mạnh: Công cuộc Đổi mới do Đảng ta khởi xướng và lãnh đạo nhất thiết phải bắt đầu từ ngọn nguồn văn hóa. Đó là truyền thống văn hóa hàng nghìn năm của dân tộc Việt Nam kết hợp với tinh hoa văn hóa nhân loại. Đổi mới phải dựa trên một nền tảng văn hóa bền vững và tiến bộ; đổi mới vì con người, cho con người. “Chiến lược con người là sự kết hợp hài hòa tăng trưởng kinh tế với phát triển văn hóa, xã hội trong đó văn hóa, xã hội nhập vào kinh tế như một nhân tố bên trong, hơn thế nữa, như mục tiêu và động lực của tăng trưởng kinh tế. Sự kết hợp hữu cơ này là một nét truyền thống thể hiện bản sắc của dân tộc ta, một nội dung cơ bản trong định hướng xã hội chủ nghĩa của chế độ ta, phù hợp với xu thế tiến bộ của thời đại ngày nay”[4]. Văn hóa phải được gắn kết chặt chẽ với chính trị, kinh tế, xã hội, quốc phòng, an ninh, đối ngoại. Khi nói về tính chất và đóng góp của văn hóa, văn nghệ với đời sống xã hội, Phạm Văn Đồng nhận định: “Trong các phương thức để tiến hành giáo dục tư tưởng, thì văn hóa, văn nghệ có tác dụng sâu sắc, thấm thía, lâu bền bậc nhất”[5]. Phạm Văn Đồng lưu ý: Chức năng cơ bản của văn hóa, văn nghệ là “hiểu biết, khám phá và sáng tạo”, là “nhân tố có tầm quan trọng bậc nhất góp phần không chỉ làm nên sự nghiệp của một con người, mà còn là động lực làm nên lịch sử của một dân tộc, của cả loài người”[6]. Theo phân tích của ông, văn hóa là cái đẹp, có thiên chức sáng tạo, điều tiết, nuôi dưỡng, nhân lên cái đẹp, cái cao cả, đẩy lùi cái xấu xa, cái thấp hèn. Xã hội xã hội chủ nghĩa mà chúng ta xây dựng phải là một xã hội tốt đẹp, nhân văn, mang lại sự phát triển toàn diện và hạnh phúc cho con người. Phạm Văn Đồng mong muốn anh chị em trí thức, văn nghệ sĩ “phải sống với cuộc chiến đấu, sống với sự nghiệp cách mạng của dân tộc, nghĩa là sống cái hiện thực vĩ đại nhất của nhân dân ta, mà đồng thời cũng là hiện thực vĩ đại của nhân dân thế giới”[7]. “Theo tôi hiểu thì sáng tạo đối với các đồng chí là phản ánh được cái mới trong xã hội, làm sao cho mọi người thấy được cái nụ, cái chồi, cái bông hoa mới của chủ nghĩa xã hội đương xuất hiện trong đời sống của xã hội và trong tâm hồn của con người”[8]. Vì lẽ đó, theo Phạm Văn Đồng, người nghệ sĩ phải tạo cho mình “một phong cách độc đáo”, “phải lắng nghe cái gì sâu xa nhất trong con người của mình, bồi dưỡng cho mình một bản lĩnh vững vàng, một phong cách độc đáo, vì nghệ thuật không phải là sản phẩm được sản xuất hàng loạt như sản xuất công nghiệp. Hãy suy nghĩ lời khuyên của Goóc-ki: Bạn hãy giữ lấy cái gì là riêng của mình, hãy săn sóc làm sao cho nó phát triển tự do. Lúc một người không có cái gì là riêng của mình, thì phải thấy ở người đó chẳng có gì hết”[9]. Cùng với Chủ tịch Hồ Chí Minh, Tổng Bí thư Trường Chinh và các đồng chí lãnh đạo Đảng, Nhà nước lúc đó, Phạm Văn Đồng là người có kiến thức sâu rộng đến độ uyên bác về tiếng Việt và luôn đau đáu về việc giữ gìn sự trong sáng của tiếng Việt. Có nhiều câu chuyện, nhiều nội dung liên quan đến vấn đề này, xin nêu ra vài ba thí dụ. Trong 2 ngày 7 và 10/2/1966, khi đế quốc Mỹ leo thang chiến tranh phá hoại ra miền Bắc, Thủ tướng Phạm Văn Đồng gợi ý Ủy ban Khoa học Xã hội Việt Nam, Viện Ngôn ngữ học và các cơ quan liên quan tổ chức Hội nghị “Giữ gìn sự trong sáng của tiếng Việt” tại Hà Nội và có bài phát biểu quan trọng tại Hội nghị. Thủ tướng nói một điều sâu xa, xúc động: Máy bay Mỹ đang ném bom dữ dội ở Khu Bốn và các nơi khác, tàn phá các làng mạc, trường học, khu dân cư. Họ muốn tiêu diệt chúng ta. Còn chúng ta, hôm nay, với sự điềm tĩnh của những con người đầy tự tin vào chính mình, vào sự tất thắng của chính nghĩa, họp mặt tại đây để bàn về việc giữ gìn sự trong sáng của tiếng Việt. Tiếng Việt còn thì dân tộc ta còn. Dân tộc ta còn thì dân tộc ta sẽ chiến thắng. “Tiếng Việt của chúng ta rất giàu; tiếng ta giàu bởi đời sống muôn màu, đời sống tư tưởng và tình cảm dồi dào của dân tộc ta; bởi kinh nghiệm đấu tranh lâu đời và phong phú, kinh nghiệm đấu tranh giai cấp, đấu tranh xã hội, đấu tranh với thiên nhiên và đấu tranh chống ngoại xâm, bởi những kinh nghiệm sống của bốn nghìn năm lịch sử dựng nước và giữ nước. Tiếng Việt chúng ta phản ánh sự hình thành và trưởng thành của xã hội Việt Nam và của dân tộc Việt Nam, của tập thể nhỏ là gia đình, họ hàng, làng xóm và của tập thể lớn là dân tộc, quốc gia”[10]… “Tiếng Việt chúng ta rất đẹp; đẹp như thế nào, đó là điều rất khó nói. Chúng ta không thể nói tiếng ta đẹp như thế nào cũng như ta không thể nào phân tích cái đẹp của ánh sáng, của thiên nhiên. Nhưng đối với chúng ta là người Việt Nam, chúng ta cảm thấy và thưởng thức một cách tự nhiên cái đẹp của tiếng nước ta, tiếng nói của quần chúng nhân dân trong ca dao và dân ca, lời văn của các nhà văn lớn. Có lẽ tiếng Việt của chúng ta đẹp bởi vì tâm hồn của người Việt Nam ta rất đẹp, bởi vì đời sống, cuộc đấu tranh của nhân dân ta từ trước tới nay là cao quý là vĩ đại, nghĩa là rất đẹp”[11]. Mười ba năm sau, ngày 29/1/1979, cũng tại Thủ đô Hà Nội, một hội nghị có nội dung và tầm quan trọng như hội nghị năm 1966 được tổ chức. Ở cả hai hội nghị, Thủ tướng Phạm Văn Đồng đề nghị mọi cơ quan, đơn vị và mọi người phải nhận thức thật đầy đủ, thật sâu sắc tầm quan trọng của công tác giữ gìn sự trong sáng của tiếng Việt; cách nói, cách viết đúng đắn tiếng ta; lưu ý việc một số tổ chức, cá nhân sử dụng tiếng Việt chưa tốt. Thủ tướng đề nghị ba khâu công việc cần làm: “Một là giữ gìn và phát triển vốn chữ của tiếng ta (tôi không muốn dùng chữ “từ vựng”). Hai là nói và viết đúng phép tắc của tiếng ta (tôi muốn thay chữ “ngữ pháp”). Ba là giữ gìn bản sắc, tinh hoa, phong cách của tiếng ta trong mọi thể văn (văn nghệ, chính trị, khoa học, kỹ thuật…). Tất nhiên, khâu thứ ba có dính với hai khâu trên, nhưng nó rộng hơn nhiều và cũng quan trọng hơn nhiều”[12]. Phạm Văn Đồng được chúng ta yêu kính, biết ơn do những công lao to lớn của ông vì Nước, vì Đảng, vì Dân. Phạm Văn Đồng sống mãi trong sự nghiệp cách mạng của chúng ta do ông để lại một tấm gương sáng ngời của người cộng sản chân chính; một tấm gương sáng ngời về cốt cách, tầm cao văn hóa, giản dị, lão thực, khiêm nhường mà vĩ đại, thân thương. PGS, TS, Nhà văn NGUYỄN THẾ KỶ (Nguyên Ủy viên Trung ương Đảng, nguyên Tổng Giám đốc Đài Tiếng nói Việt Nam, nguyên Phó Trưởng ban Tuyên giáo Trung ương) #NDO #kyniem120nam #PhạmVănĐồng #VietNam #QuangNgai #NLX #BXN --------------------------------------------------------- [1] Phạm Văn Đồng: Văn hóa và đổi mới, Nxb. Chính trị quốc gia, Hà Nội, 1994, tr.11. [2] Phạm Văn Đồng và Ngoại giao Việt Nam, Nxb. Chính trị quốc gia 2006, trang 108. [3] Sách đã dẫn. [4] Phạm Văn Đồng: Văn hóa và đổi mới, Sđd, tr. 85. [5] Phạm Văn Đồng: Tổ quốc ta, nhân dân ta, sự nghiệp ta và người nghệ sĩ, Nxb. Văn học, 1973, tr.45. [6] Phạm Văn Đồng: Về vấn đề giáo dục-đào tạo, Nxb. Chính trị quốc gia, Hà Nội, 1999, tr.6. [7] Phạm Văn Đồng: Xây dựng nền văn hóa văn nghệ ngang tầm với dân tộc ta, thời đại ta, Nxb. Sự thật, 1975, tr.124. [8] Phạm Văn Đồng: Tổ quốc ta, nhân dân ta, sự nghiệp ta và người nghệ sĩ, Sđd, tr.51. [9] Phạm Văn Đồng trong lòng nhân dân Việt Nam và bạn bè quốc tế, Nxb. Chính trị quốc gia, Hà Nội, 2002, tr.752. [10] Phạm Văn Đồng: Giữ gìn sự trong sáng của tiếng Việt, Tạp chí Nghiên cứu văn học, số 3, 1966. [11] Phạm Văn Đồng: Giữ gìn sự trong sáng của tiếng Việt, Tạp chí Ngôn ngữ, số 1, 1980. [12] Phạm Văn Đồng: Tổ quốc ta nhân dân ta sự nghiệp ta và người nghệ sĩ (in lần thứ 5 có sửa chữa, bổ sung), Nxb Văn học, Hà Nội, 1983.
+--------------------------------------------------
+2026-03-12 08:55:29 [INFO]   👍 Reactions: 2
+2026-03-12 08:55:29 [INFO]   💬 Comments:  0
+2026-03-12 08:55:29 [INFO]   🔄 Shares:    0
+2026-03-12 08:55:29 [INFO]   📸 Số ảnh:    0
+2026-03-12 08:55:29 [INFO]   🔗 Link gốc:  https://www.facebook.com/1172912414742375
+2026-03-12 08:55:29 [INFO] ============================================================
